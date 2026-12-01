@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ch10PageTitle">نظام التوعية والتدريب في الأمن السيبراني - الفصل العاشر</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slide-in-right {
+            animation: slideRight 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+        @keyframes slideRight {
+            0% { opacity: 0; transform: translateX(60px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+        .media-box { text-align: center; margin: 25px 0; }
+        .media-box img {
+            max-width: 100%; height: auto; border-radius: 12px;
+            border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .content-paragraph { color: #e2e8f0; font-size: 1.05rem; line-height: 1.8; margin-bottom: 15px; }
+        body.light-mode .content-paragraph { color: #0f172a !important; font-weight: 500; }
+
+        .sub-heading { color: #38bdf8; font-size: 1.25rem; margin: 20px 0 10px 0; }
+        body.light-mode .sub-heading { color: #2563eb !important; }
+
+        .custom-list { list-style: none; padding-right: 0; margin-bottom: 20px; }
+        .custom-list li { position: relative; padding-right: 25px; margin-bottom: 12px; color: #cbd5e1; line-height: 1.7; }
+        body.light-mode .custom-list li { color: #1e293b !important; font-weight: 500; }
+        .custom-list li::before { content: "🔹"; position: absolute; right: 0; top: 2px; }
+
+        body.light-mode .intro-card { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box h3, body.light-mode .feature-box p { color: #0f172a !important; }
+        body.light-mode .centered-title { color: #2563eb !important; }
+    </style>
+</head>
+<body>
+
+    <!-- أدوات التحكم العلوية -->
+    <div class="top-controls">
+        <a href="index.html" class="lang-switch-btn" style="text-decoration: none;" onclick="localStorage.setItem('cyberBackupEnabled', 'true');" data-i18n="backHome">🏠 العودة للرئيسية</a>
+        <button class="lang-switch-btn" onclick="toggleChapterLanguage()">🌐 EN / AR</button>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="header slide-in-right">
+        <h1 class="main-title" data-i18n="mainTitle">نظام التوعية والتدريب في الأمن السيبراني</h1>
+        <p class="subtitle" data-i18n="ch10SubTitle">الفصل العاشر: الاستجابة للحوادث - الإبلاغ عن الحوادث الأمنية والتعامل معها بالطرق الصحيحة</p>
+    </header>
+
+    <main class="main-content slide-in-right">
+
+        <!-- 1. ما هو الحادث الأمني؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch10Title1">ما هو الحادث الأمني؟</h2>
+            <p class="content-paragraph" data-i18n="ch10Text1">
+                الحادث الأمني هو أي واقعة تهدد سرّية المعلومات أو سلامتها أو توفّرها، أو تخالف سياسات الأمن، سواء كانت هجوماً متعمداً أو خطأً غير مقصود. ولا تتجنب أي جهة الحوادث تماماً مهما بلغت حمايتها، لكن الفرق بين الضرر الكبير والضرر المحدود يتوقف على سرعة الاكتشاف وصحة الاستجابة.
+            </p>
+            <h3 class="sub-heading" data-i18n="ch10SubExamples">أمثلة على الحوادث الأمنية:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_ex1">اختراق حساب بريد أو وسائل تواصل اجتماعي</li>
+                <li data-i18n="ch10_ex2">إصابة جهاز ببرمجية خبيثة أو فدية</li>
+                <li data-i18n="ch10_ex3">النقر على رابط تصيّد وإدخال بيانات فيه</li>
+                <li data-i18n="ch10_ex4">فقدان جهاز أو سرقته يحتوي على بيانات حساسة</li>
+                <li data-i18n="ch10_ex5">تسريب أو إرسال ملفات سرية إلى جهة خطأ</li>
+                <li data-i18n="ch10_ex6">محاولات دخول مشبوهة أو نشاط غير معتاد في الشبكة</li>
+                <li data-i18n="ch10_ex7">هجمات تعطيل الخدمة التي توقف المواقع والأنظمة</li>
+                <li data-i18n="ch10_ex8">ابتزاز إلكتروني أو تهديد بنشر معلومات خاصة</li>
+                <li data-i18n="ch10_ex9">استخدام غير مصرّح به للصلاحيات من شخص داخلي</li>
+            </ul>
+            <div class="media-box">
+                <img src="c10img1.jpg" alt="ما هو الحادث الأمني">
+            </div>
+        </section>
+
+        <!-- 2. أولاً: لماذا الإبلاغ مهم؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch10Title2">أولاً: لماذا الإبلاغ مهم؟</h2>
+            <ul class="custom-list">
+                <li data-i18n="ch10_rep1"><strong>يوقف انتشار الضرر مبكراً ويحمي الآخرين:</strong> قد يكون جهازك أول جهاز يُصاب، والإبلاغ يحمي بقية الشبكة.</li>
+                <li data-i18n="ch10_rep2"><strong>يمنح المختصين فرصة للتحرك السريع</strong> قبل أن يتفاقم الأمر.</li>
+                <li data-i18n="ch10_rep3"><strong>يساعد في فهم أسلوب الهجوم</strong> لمنع تكراره.</li>
+                <li data-i18n="ch10_rep4"><strong>يمكّن من استيفاء الالتزامات القانونية والتنظيمية</strong> إن وُجدت.</li>
+                <li data-i18n="ch10_rep5"><strong>يحمي المتضررين الآخرين،</strong> فقد يكون المهاجم استهدف عدة أشخاص بالطريقة نفسها.</li>
+            </ul>
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 12px; border-right: 4px solid #38bdf8; border-radius: 6px;" data-i18n="ch10ReportNote">
+                ولا تتردد خوفاً من العقاب أو الإحراج. أي شخص قد يقع ضحية لرسالة احتيالية متقنة، والتأخر في الإبلاغ هو ما يجعل الأمر أسوأ. وعلى المؤسسات أن تشجّع ثقافة الإبلاغ دون لوم.
+            </p>
+            <div class="media-box">
+                <img src="c10img2.jpg" alt="أولاً: لماذا الإبلاغ مهم">
+            </div>
+        </section>
+
+        <!-- 3. ثانياً: دورة الاستجابة للحوادث -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch10Title3">ثانياً: دورة الاستجابة للحوادث</h2>
+            <p class="content-paragraph" data-i18n="ch10Text3">
+                تتكون الاستجابة المنظمة من مراحل متتابعة:
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle1Title">1. الاستعداد</h3>
+            <p class="content-paragraph" data-i18n="ch10Cycle1Text">
+                قبل وقوع أي حادث: خطة مكتوبة، وفريق أو شخص مسؤول، وقائمة جهات اتصال، وأدوات للمراقبة، ونسخ احتياطية سليمة، وتدريب للمستخدمين.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle2Title">2. الاكتشاف والتحليل</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_c2_1">رصد التنبيهات والسلوك المشبوه</li>
+                <li data-i18n="ch10_c2_2">التأكد: هل هو حادث فعلي أم إنذار كاذب؟</li>
+                <li data-i18n="ch10_c2_3">تحديد نوعه ونطاقه وخطورته: ما الأجهزة والحسابات والبيانات المتأثرة؟</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle3Title">3. الاحتواء</h3>
+            <p class="content-paragraph" data-i18n="ch10Cycle3Text">وقف انتشار الضرر بسرعة:</p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_c3_1">عزل الأجهزة المصابة عن الشبكة</li>
+                <li data-i18n="ch10_c3_2">تعطيل الحسابات المخترقة أو تغيير كلمات مرورها</li>
+                <li data-i18n="ch10_c3_3">حجب العناوين أو الخدمات المشبوهة</li>
+                <li data-i18n="ch10_c3_4">الحفاظ على الأدلة وعدم إتلافها</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle4Title">4. الاستئصال</h3>
+            <p class="content-paragraph" data-i18n="ch10Cycle4Text">
+                إزالة سبب المشكلة: حذف البرمجية الخبيثة، وسد الثغرة المستغلة، وإغلاق الحسابات الوهمية، وإزالة الصلاحيات غير المشروعة.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle5Title">5. التعافي</h3>
+            <p class="content-paragraph" data-i18n="ch10Cycle5Text">
+                إعادة الأنظمة إلى العمل بأمان: استعادة البيانات من نسخ احتياطية سليمة، وإعادة تثبيت الأنظمة عند الحاجة، ومراقبة دقيقة بعد الإعادة للتأكد من عدم تكرار الهجوم.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch10Cycle6Title">6. الدروس المستفادة</h3>
+            <p class="content-paragraph" data-i18n="ch10Cycle6Text">
+                بعد انتهاء الحادث: توثيق ما جرى، وما نجح وما أخفق، وتحديث الإجراءات والتدريب لمنع التكرار.
+            </p>
+
+            <div class="media-box">
+                <img src="c10img3.jpg" alt="ثانياً: دورة الاستجابة للحوادث">
+            </div>
+        </section>
+
+        <!-- 4. ثالثاً: ماذا تفعل أنت كمستخدم عند الاشتباه بحادث؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch10Title4">ثالثاً: ماذا تفعل أنت كمستخدم عند الاشتباه بحادث؟</h2>
+            <h3 class="sub-heading" data-i18n="ch10SubFirstSteps">الخطوات الأولى:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_fs1">ابقَ هادئاً ولا تتسرع في التصرف العشوائي.</li>
+                <li data-i18n="ch10_fs2">افصل الجهاز عن الإنترنت والشبكة (أوقف الواي فاي أو افصل الكابل)، ولا تطفئه إلا إذا طُلب منك ذلك، فبعض الأدلة قد تضيع بالإطفاء.</li>
+                <li data-i18n="ch10_fs3">لا تحذف أي ملفات أو رسائل أو برامج مشبوهة، ولا تحاول "تنظيف" الجهاز بنفسك قبل استشارة المختصين، حفاظاً على الأدلة.</li>
+                <li data-i18n="ch10_fs4">التقط صوراً للشاشة لرسائل الخطأ أو رسائل الفدية أو الرسائل المشبوهة.</li>
+                <li data-i18n="ch10_fs5">دوّن ما حدث بالتفصيل: متى لاحظت المشكلة؟ ماذا فعلت قبلها؟ ما الرابط أو الملف الذي فتحته؟</li>
+                <li data-i18n="ch10_fs6">أبلغ الجهة المسؤولة فوراً (قسم الدعم الفني أو مسؤول الأمن في مؤسستك أو جامعتك).</li>
+                <li data-i18n="ch10_fs7">غيّر كلمات المرور من جهاز آخر نظيف، وابدأ بالحسابات المهمة (البريد والبنك).</li>
+                <li data-i18n="ch10_fs8">فعّل التحقق بخطوتين إن لم يكن مفعّلاً.</li>
+                <li data-i18n="ch10_fs9">راجع حساباتك بحثاً عن نشاط مريب (عمليات دخول من أماكن غريبة، وتغييرات في الإعدادات، ورسائل أُرسلت دون علمك).</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10SubScenarios">وقائع شائعة وما يُفعل فيها:</h3>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc1Title">إذا ضغطت على رابط تصيّد:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc1_1">افصل الجهاز عن الإنترنت، ولا تدخل أي بيانات إضافية.</li>
+                <li data-i18n="ch10_sc1_2">إن أدخلت كلمة مرور، غيّرها فوراً (وغيّرها في أي حساب آخر يستخدم الكلمة نفسها).</li>
+                <li data-i18n="ch10_sc1_3">أبلغ الجهة المسؤولة وافحص الجهاز.</li>
+            </ul>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc2Title">إذا اخترق حسابك:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc2_1">حاول استعادة الحساب عبر خيار "نسيت كلمة المرور" أو خدمة الدعم الرسمية.</li>
+                <li data-i18n="ch10_sc2_2">أبلغ جهات الاتصال بأن حسابك اختُرق حتى لا يثقوا برسائل منه.</li>
+                <li data-i18n="ch10_sc2_3">راجع الأجهزة المتصلة بالحساب وأنهِ الجلسات غير المعروفة.</li>
+                <li data-i18n="ch10_sc2_4">راجع قواعد إعادة توجيه البريد والعناوين البديلة، فقد يضيف المهاجم قواعد لمواصلة التجسس.</li>
+            </ul>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc3Title">إذا أُصبت بفدية:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc3_1">افصل الجهاز فوراً.</li>
+                <li data-i18n="ch10_sc3_2">لا تدفع المبلغ، فلا ضمان لاستعادة الملفات.</li>
+                <li data-i18n="ch10_sc3_3">أبلغ المختصين، وانتقل إلى الاستعادة من نسخة احتياطية بعد تنظيف الجهاز.</li>
+            </ul>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc4Title">إذا فُقد جهاز أو سُرق:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc4_1">استخدم خاصية تتبّع الجهاز لقفله أو مسح بياناته عن بُعد.</li>
+                <li data-i18n="ch10_sc4_2">غيّر كلمات المرور وأنهِ جلسات الحسابات المرتبطة به.</li>
+                <li data-i18n="ch10_sc4_3">أبلغ مؤسستك وجهات الاتصال المعنية، وأبلغ الجهات الرسمية إن لزم.</li>
+            </ul>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc5Title">إذا تعرضت للابتزاز الإلكتروني:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc5_1">لا تدفع ولا تستجب لتهديدات المبتز.</li>
+                <li data-i18n="ch10_sc5_2">احتفظ بكل الأدلة (الرسائل والحسابات والتواريخ) ولا تحذفها.</li>
+                <li data-i18n="ch10_sc5_3">أوقف التواصل مع المبتز، وقيّد خصوصية حساباتك.</li>
+                <li data-i18n="ch10_sc5_4">أبلغ الجهات المختصة، وتحدث إلى شخص تثق به، فأنت لست مذنباً ولست وحدك.</li>
+            </ul>
+
+            <p class="content-paragraph"><strong data-i18n="ch10Sc6Title">إذا أرسلت معلومات سرية إلى شخص خطأ:</strong></p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_sc6_1">حاول سحب الرسالة إن أمكن، واطلب من المستلم حذفها وعدم استخدامها.</li>
+                <li data-i18n="ch10_sc6_2">أبلغ مسؤول الأمن أو المسؤول المباشر فوراً.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10Sub4Title">رابعاً: ما الذي يجب أن يتضمنه بلاغ الحادث؟</h3>
+            <p class="content-paragraph" data-i18n="ch10Text4">كلما كان البلاغ أدق، كانت الاستجابة أسرع وأفضل:</p>
+            <ul class="custom-list">
+                <li data-i18n="ch10_r4_1">اسمك وطريقة التواصل معك.</li>
+                <li data-i18n="ch10_r4_2">تاريخ الحادث ووقته، ووقت اكتشافه.</li>
+                <li data-i18n="ch10_r4_3">وصف مختصر لما حدث وكيف اكتشفته.</li>
+                <li data-i18n="ch10_r4_4">الأجهزة والحسابات والأنظمة المتأثرة.</li>
+                <li data-i18n="ch10_r4_5">نوع البيانات التي قد تكون تأثرت (شخصية، مالية، سرية).</li>
+                <li data-i18n="ch10_r4_6">ما الإجراءات التي اتخذتها بالفعل.</li>
+                <li data-i18n="ch10_r4_7">أي أدلة: صور شاشة، ورسائل، وروابط (لا تضغط عليها)، وأسماء ملفات.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10Sub5Title">خامساً: إلى من نبلّغ؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_w5_1"><strong>داخل المؤسسة أو الجامعة أو الشركة:</strong> قسم تقنية المعلومات أو مسؤول أمن المعلومات أو الدعم الفني، بحسب سياسة الجهة.</li>
+                <li data-i18n="ch10_w5_2"><strong>مزوّد الخدمة:</strong> شركة البريد أو منصة التواصل أو البنك، عند اختراق حساب أو احتيال مالي. وفي الحسابات المالية اتصل بالبنك فوراً لتجميد البطاقة أو الحساب.</li>
+                <li data-i18n="ch10_w5_3"><strong>الجهات المختصة بمكافحة الجرائم الإلكترونية في بلدك، أو فريق الاستجابة للطوارئ الحاسوبية الوطني (CERT)</strong> إن وُجد، في الحالات الجسيمة أو الجنائية كالابتزاز والاحتيال المالي والتسريبات الكبيرة.</li>
+                <li data-i18n="ch10_w5_4"><strong>الأشخاص المتضررون:</strong> إذا تسربت بياناتهم أو اخترق حسابك واستُخدم في مراسلتهم.</li>
+            </ul>
+            <p class="content-paragraph" data-i18n="ch10Text5Note">
+                ويختلف الجهاز الرسمي المختص من بلد إلى آخر، فاعرف مسبقاً الجهة المعتمدة في بلدك، ودوّن أرقام التواصل في مكان يسهل الوصول إليه.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch10Sub6Title">سادساً: للمؤسسات: كيف نبني خطة استجابة؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_o6_1">وضع سياسة مكتوبة للاستجابة تحدد أنواع الحوادث ومستويات خطورتها.</li>
+                <li data-i18n="ch10_o6_2">تعيين فريق أو شخص مسؤول مع أدوار وصلاحيات واضحة (من يقرر؟ من ينفّذ؟ من يتواصل مع الإعلام والعملاء؟).</li>
+                <li data-i18n="ch10_o6_3">إعداد قائمة جهات اتصال طارئة محدّثة.</li>
+                <li data-i18n="ch10_o6_4">تدريب الموظفين على الإبلاغ، وتوفير قناة واضحة وسريعة له.</li>
+                <li data-i18n="ch10_o6_5">تفعيل التسجيل والمراقبة (Logs) للاكتشاف المبكر.</li>
+                <li data-i18n="ch10_o6_6">الاحتفاظ بنسخ احتياطية سليمة ومعزولة واختبار استعادتها.</li>
+                <li data-i18n="ch10_o6_7">إجراء تمارين محاكاة دورية للحوادث لاختبار الخطة وتحسينها.</li>
+                <li data-i18n="ch10_o6_8">معرفة الالتزامات القانونية في إبلاغ الجهات والمتضررين خلال مدد محددة عند تسرب البيانات.</li>
+                <li data-i18n="ch10_o6_9">التوثيق الجيد لكل حادث والمراجعة بعد انتهائه.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch10SubMistakes">أخطاء شائعة في التعامل مع الحوادث</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch10_m1">إخفاء الحادث أو التأخر في الإبلاغ خجلاً أو خوفاً</li>
+                <li data-i18n="ch10_m2">حذف الأدلة أو إعادة تثبيت الجهاز قبل جمع المعلومات</li>
+                <li data-i18n="ch10_m3">دفع الفدية أو الاستجابة للابتزاز</li>
+                <li data-i18n="ch10_m4">الاكتفاء بتنظيف الجهاز دون معرفة كيف حدث الاختراق، فيتكرر</li>
+                <li data-i18n="ch10_m5">نسيان تغيير كلمات المرور وإنهاء الجلسات القديمة</li>
+                <li data-i18n="ch10_m6">التواصل مع المهاجم أو محاولة "الانتقام" الإلكتروني</li>
+                <li data-i18n="ch10_m7">عدم إعلام المتضررين من تسرب بياناتهم</li>
+                <li data-i18n="ch10_m8">عدم تحديث الإجراءات بعد الحادث</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-right: 4px solid #38bdf8; border-radius: 6px; margin-top: 20px;" data-i18n="ch10Summary">
+                <strong>خلاصة:</strong> الحوادث الأمنية واقع لا يمكن تجنبه كلياً، لكن الاستعداد والسرعة وحسن التصرف تحدّد حجم الخسارة. فالمبدأ العام: اكتشف مبكراً، وأبلغ فوراً، واحتوِ الضرر، واحفظ الأدلة، ثم عالج السبب وتعلّم من التجربة. والإبلاغ السريع والصريح ليس ضعفاً ولا اعترافاً بالتقصير، بل هو أصل الحماية الجماعية.
+            </p>
+
+            <div class="media-box">
+                <img src="c10img4.jpg" alt="ثالثاً: ماذا تفعل أنت كمستخدم عند الاشتباه بحادث؟">
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0; display: flex; justify-content: space-between; gap: 15px;">
+            <a href="chapter9.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto; background: #334155; color: #f8fafc;" data-i18n="prevChapterBtn">⬅️ العودة للفصل التاسع</a>
+            <a href="chapter11.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto;" data-i18n="nextChapterBtn">الانتقال للفصل الحادي عشر: الأمن السيبراني في بيئة العمل ➡️</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footerText">جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني</p>
+    </footer>
+
+    <script>
+        let currentLang = localStorage.getItem('cyberLang') || 'ar';
+
+        const ch10Translations = {
+            ar: {
+                backHome: "🏠 العودة للرئيسية",
+                mainTitle: "نظام التوعية والتدريب في الأمن السيبراني",
+                ch10SubTitle: "الفصل العاشر: الاستجابة للحوادث - الإبلاغ عن الحوادث الأمنية والتعامل معها بالطرق الصحيحة",
+                ch10Title1: "ما هو الحادث الأمني؟",
+                ch10Text1: "الحادث الأمني هو أي واقعة تهدد سرّية المعلومات أو سلامتها أو توفّرها، أو تخالف سياسات الأمن، سواء كانت هجوماً متعمداً أو خطأً غير مقصود. ولا تتجنب أي جهة الحوادث تماماً مهما بلغت حمايتها، لكن الفرق بين الضرر الكبير والضرر المحدود يتوقف على سرعة الاكتشاف وصحة الاستجابة.",
+                ch10SubExamples: "أمثلة على الحوادث الأمنية:",
+                ch10_ex1: "اختراق حساب بريد أو وسائل تواصل اجتماعي",
+                ch10_ex2: "إصابة جهاز ببرمجية خبيثة أو فدية",
+                ch10_ex3: "النقر على رابط تصيّد وإدخال بيانات فيه",
+                ch10_ex4: "فقدان جهاز أو سرقته يحتوي على بيانات حساسة",
+                ch10_ex5: "تسريب أو إرسال ملفات سرية إلى جهة خطأ",
+                ch10_ex6: "محاولات دخول مشبوهة أو نشاط غير معتاد في الشبكة",
+                ch10_ex7: "هجمات تعطيل الخدمة التي توقف المواقع والأنظمة",
+                ch10_ex8: "ابتزاز إلكتروني أو تهديد بنشر معلومات خاصة",
+                ch10_ex9: "استخدام غير مصرّح به للصلاحيات من شخص داخلي",
+                ch10Title2: "أولاً: لماذا الإبلاغ مهم؟",
+                ch10_rep1: "يوقف انتشار الضرر مبكراً ويحمي الآخرين: قد يكون جهازك أول جهاز يُصاب، والإبلاغ يحمي بقية الشبكة.",
+                ch10_rep2: "يمنح المختصين فرصة للتحرك السريع قبل أن يتفاقم الأمر.",
+                ch10_rep3: "يساعد في فهم أسلوب الهجوم لمنع تكراره.",
+                ch10_rep4: "يمكّن من استيفاء الالتزامات القانونية والتنظيمية إن وُجدت.",
+                ch10_rep5: "يحمي المتضررين الآخرين، فقد يكون المهاجم استهدف عدة أشخاص بالطريقة نفسها.",
+                ch10ReportNote: "ولا تتردد خوفاً من العقاب أو الإحراج. أي شخص قد يقع ضحية لرسالة احتيالية متقنة، والتأخر في الإبلاغ هو ما يجعل الأمر أسوأ. وعلى المؤسسات أن تشجّع ثقافة الإبلاغ دون لوم.",
+                ch10Title3: "ثانياً: دورة الاستجابة للحوادث",
+                ch10Text3: "تتكون الاستجابة المنظمة من مراحل متتابعة:",
+                ch10Cycle1Title: "1. الاستعداد",
+                ch10Cycle1Text: "قبل وقوع أي حادث: خطة مكتوبة، وفريق أو شخص مسؤول، وقائمة جهات اتصال، وأدوات للمراقبة، ونسخ احتياطية سليمة، وتدريب للمستخدمين.",
+                ch10Cycle2Title: "2. الاكتشاف والتحليل",
+                ch10_c2_1: "رصد التنبيهات والسلوك المشبوه",
+                ch10_c2_2: "التأكد: هل هو حادث فعلي أم إنذار كاذب؟",
+                ch10_c2_3: "تحديد نوعه ونطاقه وخطورته: ما الأجهزة والحسابات والبيانات المتأثرة؟",
+                ch10Cycle3Title: "3. الاحتواء",
+                ch10Cycle3Text: "وقف انتشار الضرر بسرعة:",
+                ch10_c3_1: "عزل الأجهزة المصابة عن الشبكة",
+                ch10_c3_2: "تعطيل الحسابات المخترقة أو تغيير كلمات مرورها",
+                ch10_c3_3: "حجب العناوين أو الخدمات المشبوهة",
+                ch10_c3_4: "الحفاظ على الأدلة وعدم إتلافها",
+                ch10Cycle4Title: "4. الاستئصال",
+                ch10Cycle4Text: "إزالة سبب المشكلة: حذف البرمجية الخبيثة، وسد الثغرة المستغلة، وإغلاق الحسابات الوهمية، وإزالة الصلاحيات غير المشروعة.",
+                ch10Cycle5Title: "5. التعافي",
+                ch10Cycle5Text: "إعادة الأنظمة إلى العمل بأمان: استعادة البيانات من نسخ احتياطية سليمة، وإعادة تثبيت الأنظمة عند الحاجة، ومراقبة دقيقة بعد الإعادة للتأكد من عدم تكرار الهجوم.",
+                ch10Cycle6Title: "6. الدروس المستفادة",
+                ch10Cycle6Text: "بعد انتهاء الحادث: توثيق ما جرى، وما نجح وما أخفق، وتحديث الإجراءات والتدريب لمنع التكرار.",
+                ch10Title4: "ثالثاً: ماذا تفعل أنت كمستخدم عند الاشتباه بحادث؟",
+                ch10SubFirstSteps: "الخطوات الأولى:",
+                ch10_fs1: "ابقَ هادئاً ولا تتسرع في التصرف العشوائي.",
+                ch10_fs2: "افصل الجهاز عن الإنترنت والشبكة (أوقف الواي فاي أو افصل الكابل)، ولا تطفئه إلا إذا طُلب منك ذلك، فبعض الأدلة قد تضيع بالإطفاء.",
+                ch10_fs3: "لا تحذف أي ملفات أو رسائل أو برامج مشبوهة، ولا تحاول \"تنظيف\" الجهاز بنفسك قبل استشارة المختصين، حفاظاً على الأدلة.",
+                ch10_fs4: "التقط صوراً للشاشة لرسائل الخطأ أو رسائل الفدية أو الرسائل المشبوهة.",
+                ch10_fs5: "دوّن ما حدث بالتفصيل: متى لاحظت المشكلة؟ ماذا فعلت قبلها؟ ما الرابط أو الملف الذي فتحته؟",
+                ch10_fs6: "أبلغ الجهة المسؤولة فوراً (قسم الدعم الفني أو مسؤول الأمن في مؤسستك أو جامعتك).",
+                ch10_fs7: "غيّر كلمات المرور من جهاز آخر نظيف، وابدأ بالحسابات المهمة (البريد والبنك).",
+                ch10_fs8: "فعّل التحقق بخطوتين إن لم يكن مفعّلاً.",
+                ch10_fs9: "راجع حساباتك بحثاً عن نشاط مريب (عمليات دخول من أماكن غريبة، وتغييرات في الإعدادات، ورسائل أُرسلت دون علمك).",
+                ch10SubScenarios: "وقائع شائعة وما يُفعل فيها:",
+                ch10Sc1Title: "إذا ضغطت على رابط تصيّد:",
+                ch10_sc1_1: "افصل الجهاز عن الإنترنت، ولا تدخل أي بيانات إضافية.",
+                ch10_sc1_2: "إن أدخلت كلمة مرور، غيّرها فوراً (وغيّرها في أي حساب آخر يستخدم الكلمة نفسها).",
+                ch10_sc1_3: "أبلغ الجهة المسؤولة وافحص الجهاز.",
+                ch10Sc2Title: "إذا اخترق حسابك:",
+                ch10_sc2_1: "حاول استعادة الحساب عبر خيار \"نسيت كلمة المرور\" أو خدمة الدعم الرسمية.",
+                ch10_sc2_2: "أبلغ جهات الاتصال بأن حسابك اختُرق حتى لا يثقوا برسائل منه.",
+                ch10_sc2_3: "راجع الأجهزة المتصلة بالحساب وأنهِ الجلسات غير المعروفة.",
+                ch10_sc2_4: "راجع قواعد إعادة توجيه البريد والعناوين البديلة، فقد يضيف المهاجم قواعد لمواصلة التجسس.",
+                ch10Sc3Title: "إذا أُصبت بفدية:",
+                ch10_sc3_1: "افصل الجهاز فوراً.",
+                ch10_sc3_2: "لا تدفع المبلغ، فلا ضمان لاستعادة الملفات.",
+                ch10_sc3_3: "أبلغ المختصين، وانتقل إلى الاستعادة من نسخة احتياطية بعد تنظيف الجهاز.",
+                ch10Sc4Title: "إذا فُقد جهاز أو سُرق:",
+                ch10_sc4_1: "استخدم خاصية تتبّع الجهاز لقفله أو مسح بياناته عن بُعد.",
+                ch10_sc4_2: "غيّر كلمات المرور وأنهِ جلسات الحسابات المرتبطة به.",
+                ch10_sc4_3: "أبلغ مؤسستك وجهات الاتصال المعنية، وأبلغ الجهات الرسمية إن لزم.",
+                ch10Sc5Title: "إذا تعرضت للابتزاز الإلكتروني:",
+                ch10_sc5_1: "لا تدفع ولا تستجب لتهديدات المبتز.",
+                ch10_sc5_2: "احتفظ بكل الأدلة (الرسائل والحسابات والتواريخ) ولا تحذفها.",
+                ch10_sc5_3: "أوقف التواصل مع المبتز، وقيّد خصوصية حساباتك.",
+                ch10_sc5_4: "أبلغ الجهات المختصة، وتحدث إلى شخص تثق به، فأنت لست مذنباً ولست وحدك.",
+                ch10Sc6Title: "إذا أرسلت معلومات سرية إلى شخص خطأ:",
+                ch10_sc6_1: "حاول سحب الرسالة إن أمكن، واطلب من المستلم حذفها وعدم استخدامها.",
+                ch10_sc6_2: "أبلغ مسؤول الأمن أو المسؤول المباشر فوراً.",
+                ch10Sub4Title: "رابعاً: ما الذي يجب أن يتضمنه بلاغ الحادث؟",
+                ch10Text4: "كلما كان البلاغ أدق، كانت الاستجابة أسرع وأفضل:",
+                ch10_r4_1: "اسمك وطريقة التواصل معك.",
+                ch10_r4_2: "تاريخ الحادث ووقته، ووقت اكتشافه.",
+                ch10_r4_3: "وصف مختصر لما حدث وكيف اكتشفته.",
+                ch10_r4_4: "الأجهزة والحسابات والأنظمة المتأثرة.",
+                ch10_r4_5: "نوع البيانات التي قد تكون تأثرت (شخصية، مالية، سرية).",
+                ch10_r4_6: "ما الإجراءات التي اتخذتها بالفعل.",
+                ch10_r4_7: "أي أدلة: صور شاشة، ورسائل، وروابط (لا تضغط عليها)، وأسماء ملفات.",
+                ch10Sub5Title: "خامساً: إلى من نبلّغ؟",
+                ch10_w5_1: "داخل المؤسسة أو الجامعة أو الشركة: قسم تقنية المعلومات أو مسؤول أمن المعلومات أو الدعم الفني، بحسب سياسة الجهة.",
+                ch10_w5_2: "مزوّد الخدمة: شركة البريد أو منصة التواصل أو البنك، عند اختراق حساب أو احتيال مالي. وفي الحسابات المالية اتصل بالبنك فوراً لتجميد البطاقة أو الحساب.",
+                ch10_w5_3: "الجهات المختصة بمكافحة الجرائم الإلكترونية في بلدك، أو فريق الاستجابة للطوارئ الحاسوبية الوطني (CERT) إن وُجد، في الحالات الجسيمة أو الجنائية كالابتزاز والاحتيال المالي والتسريبات الكبيرة.",
+                ch10_w5_4: "الأشخاص المتضررون: إذا تسربت بياناتهم أو اخترق حسابك واستُخدم في مراسلتهم.",
+                ch10Text5Note: "ويختلف الجهاز الرسمي المختص من بلد إلى آخر، فاعرف مسبقاً الجهة المعتمدة في بلدك، ودوّن أرقام التواصل في مكان يسهل الوصول إليه.",
+                ch10Sub6Title: "سادساً: للمؤسسات: كيف نبني خطة استجابة؟",
+                ch10_o6_1: "وضع سياسة مكتوبة للاستجابة تحدد أنواع الحوادث ومستويات خطورتها.",
+                ch10_o6_2: "تعيين فريق أو شخص مسؤول مع أدوار وصلاحيات واضحة (من يقرر؟ من ينفّذ؟ من يتواصل مع الإعلام والعملاء؟).",
+                ch10_o6_3: "إعداد قائمة جهات اتصال طارئة محدّثة.",
+                ch10_o6_4: "تدريب الموظفين على الإبلاغ، وتوفير قناة واضحة وسريعة له.",
+                ch10_o6_5: "تفعيل التسجيل والمراقبة (Logs) للاكتشاف المبكر.",
+                ch10_o6_6: "الاحتفاظ بنسخ احتياطية سليمة ومعزولة واختبار استعادتها.",
+                ch10_o6_7: "إجراء تمارين محاكاة دورية للحوادث لاختبار الخطة وتحسينها.",
+                ch10_o6_8: "معرفة الالتزامات القانونية في إبلاغ الجهات والمتضررين خلال مدد محددة عند تسرب البيانات.",
+                ch10_o6_9: "التوثيق الجيد لكل حادث والمراجعة بعد انتهائه.",
+                ch10SubMistakes: "أخطاء شائعة في التعامل مع الحوادث",
+                ch10_m1: "إخفاء الحادث أو التأخر في الإبلاغ خجلاً أو خوفاً",
+                ch10_m2: "حذف الأدلة أو إعادة تثبيت الجهاز قبل جمع المعلومات",
+                ch10_m3: "دفع الفدية أو الاستجابة للابتزاز",
+                ch10_m4: "الاكتفاء بتنظيف الجهاز دون معرفة كيف حدث الاختراق، فيتكرر",
+                ch10_m5: "نسيان تغيير كلمات المرور وإنهاء الجلسات القديمة",
+                ch10_m6: "التواصل مع المهاجم أو محاولة \"الانتقام\" الإلكتروني",
+                ch10_m7: "عدم إعلام المتضررين من تسرب بياناتهم",
+                ch10_m8: "عدم تحديث الإجراءات بعد الحادث",
+                ch10Summary: "خلاصة: الحوادث الأمنية واقع لا يمكن تجنبه كلياً، لكن الاستعداد والسرعة وحسن التصرف تحدّد حجم الخسارة. فالمبدأ العام: اكتشف مبكراً، وأبلغ فوراً، واحتوِ الضرر، واحفظ الأدلة، ثم عالج السبب وتعلّم من التجربة. والإبلاغ السريع والصريح ليس ضعفاً ولا اعترافاً بالتقصير، بل هو أصل الحماية الجماعية.",
+                prevChapterBtn: "⬅️ العودة للفصل التاسع",
+                nextChapterBtn: "الانتقال للفصل الحادي عشر: الأمن السيبراني في بيئة العمل ➡️",
+                footerText: "جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني"
+            },
+            en: {
+                backHome: "🏠 Back to Home",
+                mainTitle: "Cybersecurity Awareness and Training System",
+                ch10SubTitle: "Chapter 10: Incident Response - Reporting security incidents and handling them properly",
+                ch10Title1: "What is a Security Incident?",
+                ch10Text1: "A security incident is any event that threatens the confidentiality, integrity, or availability of information, or violates security policies, whether an intentional attack or an unintentional mistake. No organization can avoid incidents entirely regardless of its defenses, but the difference between major and limited damage depends on speed of detection and proper response.",
+                ch10SubExamples: "Examples of Security Incidents:",
+                ch10_ex1: "Compromise of an email or social media account",
+                ch10_ex2: "Device infection with malware or ransomware",
+                ch10_ex3: "Clicking a phishing link and entering credentials",
+                ch10_ex4: "Loss or theft of a device containing sensitive data",
+                ch10_ex5: "Leaking or sending confidential files to the wrong recipient",
+                ch10_ex6: "Suspicious login attempts or unusual network activity",
+                ch10_ex7: "Denial-of-Service (DoS) attacks taking down websites and systems",
+                ch10_ex8: "Cyber extortion or threats to publish private information",
+                ch10_ex9: "Unauthorized use of privileges by an insider",
+                ch10Title2: "First: Why is Reporting Important?",
+                ch10_rep1: "Stops damage spread early and protects others: Your device may be the first infected, and reporting protects the rest of the network.",
+                ch10_rep2: "Gives specialists a chance to act quickly before the situation escalates.",
+                ch10_rep3: "Helps understand the attack method to prevent recurrence.",
+                ch10_rep4: "Enables fulfillment of legal and regulatory obligations if applicable.",
+                ch10_rep5: "Protects other victims, as the attacker may have targeted multiple people the same way.",
+                ch10ReportNote: "Do not hesitate out of fear of punishment or embarrassment. Anyone can fall victim to a convincing scam message, and delaying the report only makes matters worse. Organizations must encourage a blame-free reporting culture.",
+                ch10Title3: "Second: The Incident Response Lifecycle",
+                ch10Text3: "Structured response consists of sequential phases:",
+                ch10Cycle1Title: "1. Preparation",
+                ch10Cycle1Text: "Before any incident occurs: a written plan, a designated team or person in charge, a contact list, monitoring tools, healthy backups, and user training.",
+                ch10Cycle2Title: "2. Detection & Analysis",
+                ch10_c2_1: "Monitoring alerts and suspicious behavior",
+                ch10_c2_2: "Verification: Is it an actual incident or a false alarm?",
+                ch10_c2_3: "Determining its type, scope, and severity: Which devices, accounts, and data are affected?",
+                ch10Cycle3Title: "3. Containment",
+                ch10Cycle3Text: "Stopping the spread of damage rapidly:",
+                ch10_c3_1: "Isolating infected devices from the network",
+                ch10_c3_2: "Disabling compromised accounts or changing their passwords",
+                ch10_c3_3: "Blocking suspicious addresses or services",
+                ch10_c3_4: "Preserving evidence without destroying it",
+                ch10Cycle4Title: "4. Eradication",
+                ch10Cycle4Text: "Removing the root cause: deleting malware, patching exploited vulnerabilities, closing fake accounts, and revoking unauthorized privileges.",
+                ch10Cycle5Title: "5. Recovery",
+                ch10Cycle5Text: "Returning systems to safe operation: restoring data from clean backups, reinstalling systems when needed, and closely monitoring afterward to ensure the attack does not recur.",
+                ch10Cycle6Title: "6. Lessons Learned",
+                ch10Cycle6Text: "After the incident concludes: documenting what happened, what worked and what failed, and updating procedures and training to prevent recurrence.",
+                ch10Title4: "Third: What Should You Do as a User When Suspecting an Incident?",
+                ch10SubFirstSteps: "First Steps:",
+                ch10_fs1: "Stay calm and do not rush into random actions.",
+                ch10_fs2: "Disconnect the device from the internet and network (turn off Wi-Fi or unplug the cable), and do not shut it down unless instructed, as shutting down can destroy volatile evidence.",
+                ch10_fs3: "Do not delete suspicious files, messages, or programs, and do not try to 'clean' the device yourself before consulting specialists, to preserve evidence.",
+                ch10_fs4: "Take screenshots of error messages, ransom notes, or suspicious messages.",
+                ch10_fs5: "Document what happened in detail: When did you notice the issue? What did you do beforehand? Which link or file did you open?",
+                ch10_fs6: "Report immediately to the responsible authority (IT support or the security officer at your organization or university).",
+                ch10_fs7: "Change passwords from another clean device, starting with critical accounts (email and banking).",
+                ch10_fs8: "Enable Two-Factor Authentication (2FA) if not already enabled.",
+                ch10_fs9: "Review your accounts for suspicious activity (logins from unfamiliar locations, settings changes, or messages sent without your knowledge).",
+                ch10SubScenarios: "Common Scenarios and What to Do:",
+                ch10Sc1Title: "If you clicked a phishing link:",
+                ch10_sc1_1: "Disconnect the device from the internet and do not enter any additional data.",
+                ch10_sc1_2: "If you entered a password, change it immediately (and change it on any other account reusing the same password).",
+                ch10_sc1_3: "Report to the responsible team and scan the device.",
+                ch10Sc2Title: "If your account is compromised:",
+                ch10_sc2_1: "Attempt to recover the account via 'Forgot Password' or official support.",
+                ch10_sc2_2: "Notify your contacts that your account was hacked so they do not trust messages sent from it.",
+                ch10_sc2_3: "Review connected devices and terminate unknown sessions.",
+                ch10_sc2_4: "Check email forwarding rules and recovery addresses, as attackers may add rules to continue spying.",
+                ch10Sc3Title: "If hit by ransomware:",
+                ch10_sc3_1: "Disconnect the device immediately.",
+                ch10_sc3_2: "Do not pay the ransom; there is no guarantee files will be recovered.",
+                ch10_sc3_3: "Notify specialists and proceed to restore from a clean backup after wiping/cleaning the device.",
+                ch10Sc4Title: "If a device is lost or stolen:",
+                ch10_sc4_1: "Use device tracking features to lock it or remotely wipe its data.",
+                ch10_sc4_2: "Change passwords and terminate active sessions linked to that device.",
+                ch10_sc4_3: "Notify your organization, relevant contacts, and official authorities if necessary.",
+                ch10Sc5Title: "If subjected to cyber extortion:",
+                ch10_sc5_1: "Do not pay and do not comply with the extortionist's threats.",
+                ch10_sc5_2: "Preserve all evidence (messages, accounts, timestamps) and do not delete them.",
+                ch10_sc5_3: "Stop communicating with the extortionist and tighten privacy settings on your accounts.",
+                ch10_sc5_4: "Report to competent authorities and speak to someone you trust—you are neither guilty nor alone.",
+                ch10Sc6Title: "If you sent confidential info to the wrong person:",
+                ch10_sc6_1: "Attempt to recall the message if possible, and ask the recipient to delete it and not use it.",
+                ch10_sc6_2: "Notify the security officer or direct supervisor immediately.",
+                ch10Sub4Title: "Fourth: What Should an Incident Report Include?",
+                ch10Text4: "The more accurate the report, the faster and better the response:",
+                ch10_r4_1: "Your name and contact details.",
+                ch10_r4_2: "Date and time of the incident, and when it was discovered.",
+                ch10_r4_3: "A brief description of what happened and how you noticed it.",
+                ch10_r4_4: "Affected devices, accounts, and systems.",
+                ch10_r4_5: "Type of data that may have been impacted (personal, financial, confidential).",
+                ch10_r4_6: "Actions you have already taken.",
+                ch10_r4_7: "Any evidence: screenshots, messages, URLs (do not click them), and filenames.",
+                ch10Sub5Title: "Fifth: Who Do We Report To?",
+                ch10_w5_1: "Inside your organization, university, or company: IT department, Information Security Officer, or Help Desk, per internal policy.",
+                ch10_w5_2: "Service provider: Email provider, social platform, or bank in case of account compromise or financial fraud. For financial accounts, call the bank immediately to freeze the card or account.",
+                ch10_w5_3: "Cybercrime law enforcement agencies in your country, or the national Computer Emergency Response Team (CERT) if available, in severe or criminal cases like extortion, financial fraud, and major breaches.",
+                ch10_w5_4: "Affected individuals: If their data was leaked or your compromised account was used to message them.",
+                ch10Text5Note: "The official competent authority varies by country, so identify your country's designated body in advance and keep contact numbers easily accessible.",
+                ch10Sub6Title: "Sixth: For Organizations: How to Build a Response Plan?",
+                ch10_o6_1: "Establish a written response policy defining incident types and severity levels.",
+                ch10_o6_2: "Assign a responsible team or lead with clear roles and authority (who decides? who executes? who communicates with media and clients?).",
+                ch10_o6_3: "Maintain an up-to-date emergency contact list.",
+                ch10_o6_4: "Train employees on reporting and provide a clear, rapid reporting channel.",
+                ch10_o6_5: "Enable logging and monitoring for early detection.",
+                ch10_o6_6: "Maintain healthy, isolated backups and test their restoration.",
+                ch10_o6_7: "Conduct periodic incident simulation drills to test and improve the plan.",
+                ch10_o6_8: "Know legal obligations for notifying authorities and affected parties within mandated timeframes upon data breaches.",
+                ch10_o6_9: "Thoroughly document every incident and conduct a post-incident review.",
+                ch10SubMistakes: "Common Mistakes in Handling Incidents",
+                ch10_m1: "Hiding the incident or delaying reporting out of shame or fear",
+                ch10_m2: "Deleting evidence or reinstalling the system before gathering information",
+                ch10_m3: "Paying ransom or giving in to extortion",
+                ch10_m4: "Merely cleaning the device without finding how the breach occurred, leading to recurrence",
+                ch10_m5: "Forgetting to change passwords and terminate old sessions",
+                ch10_m6: "Contacting the attacker or attempting cyber 'retaliation'",
+                ch10_m7: "Failing to notify individuals affected by data leaks",
+                ch10_m8: "Failing to update procedures after an incident",
+                ch10Summary: "Summary: Security incidents are an unavoidable reality, but preparedness, speed, and sound judgment determine the extent of loss. The core principle: detect early, report immediately, contain the damage, preserve evidence, then fix the root cause and learn from the experience. Prompt, honest reporting is neither weakness nor an admission of fault—it is the foundation of collective protection.",
+                prevChapterBtn: "⬅️ Back to Chapter 9",
+                nextChapterBtn: "Proceed to Chapter 11: Workplace Cybersecurity ➡️",
+                footerText: "All Rights Reserved © 2027 | Cybersecurity Awareness and Training System"
+            }
+        };
+
+        function toggleChapterLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            localStorage.setItem('cyberLang', currentLang);
+            const htmlRoot = document.getElementById('htmlRoot');
+            htmlRoot.setAttribute('lang', currentLang);
+            htmlRoot.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (ch10Translations[currentLang][key]) {
+                    el.innerText = ch10Translations[currentLang][key];
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (currentLang === 'en') {
+                toggleChapterLanguage();
+                currentLang = 'en';
+            }
+            if (localStorage.getItem('cyberThemeMode') === 'light') {
+                document.body.classList.add('light-mode');
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

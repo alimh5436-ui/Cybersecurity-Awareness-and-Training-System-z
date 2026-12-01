@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ch8PageTitle">نظام التوعية والتدريب في الأمن السيبراني - الفصل الثامن</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slide-in-right {
+            animation: slideRight 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+        @keyframes slideRight {
+            0% { opacity: 0; transform: translateX(60px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+        .media-box { text-align: center; margin: 25px 0; }
+        .media-box img {
+            max-width: 100%; height: auto; border-radius: 12px;
+            border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .content-paragraph { color: #e2e8f0; font-size: 1.05rem; line-height: 1.8; margin-bottom: 15px; }
+        body.light-mode .content-paragraph { color: #0f172a !important; font-weight: 500; }
+
+        .sub-heading { color: #38bdf8; font-size: 1.25rem; margin: 20px 0 10px 0; }
+        body.light-mode .sub-heading { color: #2563eb !important; }
+
+        .custom-list { list-style: none; padding-right: 0; margin-bottom: 20px; }
+        .custom-list li { position: relative; padding-right: 25px; margin-bottom: 12px; color: #cbd5e1; line-height: 1.7; }
+        body.light-mode .custom-list li { color: #1e293b !important; font-weight: 500; }
+        .custom-list li::before { content: "🔹"; position: absolute; right: 0; top: 2px; }
+
+        body.light-mode .intro-card { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box h3, body.light-mode .feature-box p { color: #0f172a !important; }
+        body.light-mode .centered-title { color: #2563eb !important; }
+    </style>
+</head>
+<body>
+
+    <!-- أدوات التحكم العلوية -->
+    <div class="top-controls">
+        <a href="index.html" class="lang-switch-btn" style="text-decoration: none;" onclick="localStorage.setItem('cyberBackupEnabled', 'true');" data-i18n="backHome">🏠 العودة للرئيسية</a>
+        <button class="lang-switch-btn" onclick="toggleChapterLanguage()">🌐 EN / AR</button>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="header slide-in-right">
+        <h1 class="main-title" data-i18n="mainTitle">نظام التوعية والتدريب في الأمن السيبراني</h1>
+        <p class="subtitle" data-i18n="ch8SubTitle">الفصل الثامن: أمن الأجهزة - حماية الحواسيب والهواتف والراوتر وأجهزة إنترنت الأشياء</p>
+    </header>
+
+    <main class="main-content slide-in-right">
+
+        <!-- 1. لماذا يهمّ أمن الأجهزة؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title1">لماذا يهمّ أمن الأجهزة؟</h2>
+            <p class="content-paragraph" data-i18n="ch8Text1">
+                الأجهزة التي نستخدمها يومياً، مثل الحاسوب والهاتف واللوحي والراوتر وحتى الساعات الذكية، هي بوابتنا إلى كل ما نملكه رقمياً. فإذا اخترق المهاجم جهازاً واحداً، قد يصل إلى حساباتك وصورك ورسائلك وبياناتك المصرفية. وكثير من الاختراقات لا تحتاج إلى مهارات معقدة، بل تستغل جهازاً قديماً غير محدَّث أو إعداداً ضعيفاً أهمله صاحبه.
+            </p>
+            <div class="media-box">
+                <img src="c8img1.jpg" alt="لماذا يهمّ أمن الأجهزة؟">
+            </div>
+        </section>
+
+        <!-- 2. أولاً: التحديثات الأمنية -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title2">أولاً: التحديثات الأمنية</h2>
+
+            <h3 class="sub-heading" data-i18n="ch8SubImp">ما أهميتها؟</h3>
+            <p class="content-paragraph" data-i18n="ch8TextImp">
+                البرامج تحتوي أحياناً على ثغرات، أي أخطاء في التصميم يمكن استغلالها لاختراق الجهاز. وعندما تكتشفها الشركات تصدر تحديثات تسدّها. وبمجرد إعلان الثغرة يبدأ المهاجمون بالبحث عن الأجهزة التي لم تُحدَّث بعد، فكل يوم تأخير يزيد المخاطرة.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch8SubWhatUpd">ما الذي يجب تحديثه؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_wu1">نظام التشغيل (ويندوز، أندرويد، iOS، لينكس، macOS)</li>
+                <li data-i18n="ch8_wu2">المتصفح وإضافاته</li>
+                <li data-i18n="ch8_wu3">التطبيقات والبرامج المثبّتة</li>
+                <li data-i18n="ch8_wu4">برامج التشغيل (Drivers) ونظام الراوتر (Firmware)</li>
+                <li data-i18n="ch8_wu5">برنامج الحماية نفسه وقاعدة بياناته</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubTipsUpd">نصائح عملية:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_tu1">فعّل التحديث التلقائي حيثما أمكن.</li>
+                <li data-i18n="ch8_tu2">لا تؤجل إعادة التشغيل المطلوبة لإكمال التحديث أياماً طويلة.</li>
+                <li data-i18n="ch8_tu3">حمّل التحديثات من المصادر الرسمية فقط (متجر التطبيقات أو موقع الشركة المصنّعة)، وتجنّب "التحديثات" التي تصلك عبر روابط في رسائل أو إعلانات منبثقة.</li>
+                <li data-i18n="ch8_tu4">أزل البرامج التي لم تعد مدعومة أو لا تحتاج إليها.</li>
+                <li data-i18n="ch8_tu5">إذا انتهى دعم جهازك أو نظامك (لم تعد الشركة تصدر له تحديثات)، ففكّر في الترقية لأنه يصبح هدفاً سهلاً.</li>
+                <li data-i18n="ch8_tu6">تحقق دورياً من تحديثات الأجهزة المنسية مثل الراوتر والكاميرات الذكية والتلفاز الذكي.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c8img2.jpg" alt="التحديثات الأمنية">
+            </div>
+        </section>
+
+        <!-- 3. ثانياً: مكافحة البرمجيات الخبيثة -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title3">ثانياً: مكافحة البرمجيات الخبيثة</h2>
+
+            <h3 class="sub-heading" data-i18n="ch8SubAntivirus">استخدم برنامج حماية موثوقاً:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_av1">يكفي في الغالب الاعتماد على برنامج واحد جيد، مثل حماية ويندوز المدمجة (Microsoft Defender) أو حلول موثوقة معروفة. وتشغيل عدة برامج حماية معاً قد يسبب تعارضاً وبطئاً.</li>
+                <li data-i18n="ch8_av2">فعّل الحماية في الوقت الفعلي (Real-time Protection).</li>
+                <li data-i18n="ch8_av3">حدّث قاعدة بيانات البرنامج باستمرار.</li>
+                <li data-i18n="ch8_av4">أجرِ فحصاً شاملاً بين وقت وآخر، وافحص الوسائط الخارجية (فلاش، أقراص) قبل فتحها.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubBehaviors">سلوكيات تقلل الإصابة:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_bh1">لا تثبّت برامج من مصادر غير موثوقة أو نسخاً مقرصنة.</li>
+                <li data-i18n="ch8_bh2">لا تفتح مرفقات أو روابط من رسائل غير متوقعة.</li>
+                <li data-i18n="ch8_bh3">تجنّب النقر على الإعلانات المنبثقة التي تدّعي أن جهازك مصاب.</li>
+                <li data-i18n="ch8_bh4">انتبه لامتدادات الملفات المزدوجة (مثل ملف يبدو صورة وهو برنامج تنفيذي).</li>
+                <li data-i18n="ch8_bh5">اقرأ الصلاحيات التي يطلبها التطبيق قبل الموافقة عليها، وارفض ما لا يتعلق بوظيفته.</li>
+                <li data-i18n="ch8_bh6">لا تعطّل برنامج الحماية لتشغيل برنامج ما إلا إذا كنت متأكداً تماماً من مصدره.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubSigns">علامات قد تدل على إصابة جهازك:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_sg1">بطء مفاجئ أو سخونة غير معتادة</li>
+                <li data-i18n="ch8_sg2">نفاد غير مبرر في البطارية أو استهلاك البيانات</li>
+                <li data-i18n="ch8_sg3">ظهور برامج أو إضافات لم تثبّتها</li>
+                <li data-i18n="ch8_sg4">تغيّر الصفحة الرئيسية أو محرك البحث في المتصفح</li>
+                <li data-i18n="ch8_sg5">رسائل أو إعلانات تظهر باستمرار</li>
+                <li data-i18n="ch8_sg6">تعطّل برنامج الحماية أو تغيّر إعداداته</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubSusp">ماذا تفعل عند الشك بالإصابة؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_sp1">افصل الجهاز عن الإنترنت.</li>
+                <li data-i18n="ch8_sp2">شغّل فحصاً كاملاً ببرنامج الحماية.</li>
+                <li data-i18n="ch8_sp3">أزل أي برامج مشبوهة.</li>
+                <li data-i18n="ch8_sp4">غيّر كلمات المرور من جهاز آخر نظيف.</li>
+                <li data-i18n="ch8_sp5">إذا استمرت المشكلة، أعد ضبط الجهاز أو تثبيت النظام من جديد بعد أخذ نسخة احتياطية سليمة.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c8img3.jpg" alt="مكافحة البرمجيات الخبيثة">
+            </div>
+        </section>
+
+        <!-- 4. ثالثاً: تأمين الأجهزة الشخصية -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title4">ثالثاً: تأمين الأجهزة الشخصية</h2>
+
+            <h3 class="sub-heading" data-i18n="ch8SubLock">1. قفل الشاشة:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_lk1">استخدم رمزاً قوياً (6 أرقام فأكثر) أو كلمة مرور أو بصمة أو بصمة وجه.</li>
+                <li data-i18n="ch8_lk2">اضبط القفل التلقائي بعد وقت قصير من عدم الاستخدام.</li>
+                <li data-i18n="ch8_lk3">تجنّب الأنماط والرموز السهلة التخمين مثل تاريخ الميلاد أو 123456.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubEnc">2. تشفير الجهاز:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_ec1">فعّل تشفير القرص (BitLocker في ويندوز، وتشفير الجهاز في أندرويد وiOS)، فإذا ضاع الجهاز أو سُرق بقيت بياناتك غير مقروءة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubAcc">3. حسابات الاستخدام:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_ac1">استخدم حساباً عادياً للعمل اليومي وليس حساب المدير، وأعطِ صلاحيات المدير فقط عند الحاجة.</li>
+                <li data-i18n="ch8_ac2">أنشئ حساباً منفصلاً لكل شخص يستخدم الجهاز.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubFw">4. جدار الحماية:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_fw1">أبقِ جدار حماية النظام مفعّلاً.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubPhys">5. الحماية المادية:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_ph1">لا تترك جهازك دون مراقبة في الأماكن العامة.</li>
+                <li data-i18n="ch8_ph2">أقفل الشاشة عند مغادرة مكانك.</li>
+                <li data-i18n="ch8_ph3">لا تشحن جهازك من منافذ شحن عامة مجهولة إلا بكابل أو وصلة تمنع نقل البيانات.</li>
+                <li data-i18n="ch8_ph4">لا توصّل أقراص فلاش وجدتها أو أُعطيت لك من مجهول.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubFind">6. تتبّع الجهاز ومسحه عن بُعد:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_fn1">فعّل ميزة "العثور على جهازي"، لتحدد موقعه وتقفله أو تمسح بياناته إذا فُقد.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubConn">7. الاتصالات:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_cn1">أوقف البلوتوث والواي فاي والمشاركة (AirDrop وغيرها) عندما لا تحتاج إليها.</li>
+                <li data-i18n="ch8_cn2">تجنّب الاتصال التلقائي بالشبكات العامة المفتوحة.</li>
+                <li data-i18n="ch8_cn3">استخدم VPN موثوقاً عند الاتصال بشبكات عامة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubApps">8. التطبيقات:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_ap1">حمّل التطبيقات من المتاجر الرسمية فقط.</li>
+                <li data-i18n="ch8_ap2">راجع قائمة التطبيقات دورياً وأزل ما لا تستخدمه.</li>
+                <li data-i18n="ch8_ap3">راجع الصلاحيات الممنوحة (الكاميرا والميكروفون والموقع وجهات الاتصال) وسحبها عند عدم الحاجة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubBrowser">9. المتصفح:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_br1">أبقِه محدّثاً وقلّل الإضافات إلى الضرورية الموثوقة فقط.</li>
+                <li data-i18n="ch8_br2">لا تحفظ كلمات المرور في المتصفح إن لم يكن محمياً بكلمة مرور رئيسية، والأفضل استخدام مدير كلمات مرور.</li>
+                <li data-i18n="ch8_br3">انتبه لتحذيرات المواقع غير الآمنة، وتأكد من وجود القفل وبروتوكول HTTPS.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch8SubBk">10. النسخ الاحتياطي:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch8_bk1">احتفظ بنسخة احتياطية منتظمة من بياناتك، لتستعيدها إن ضاع الجهاز أو أصيب.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c8img4.jpg" alt="تأمين الأجهزة الشخصية">
+            </div>
+        </section>
+
+        <!-- 5. رابعاً: أجهزة إنترنت الأشياء والراوتر -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title5">رابعاً: أجهزة إنترنت الأشياء والراوتر</h2>
+            <p class="content-paragraph" data-i18n="ch8Text5">
+                الكاميرات الذكية والتلفاز والأجهزة المنزلية والراوتر كلها أجهزة متصلة بالإنترنت، ويغفل كثيرون عن تأمينها:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch8_iot1">غيّر كلمات المرور الافتراضية فوراً.</li>
+                <li data-i18n="ch8_iot2">حدّث نظامها دورياً.</li>
+                <li data-i18n="ch8_iot3">ضعها على شبكة منفصلة (شبكة الضيوف) إن أمكن.</li>
+                <li data-i18n="ch8_iot4">عطّل الميزات والخدمات التي لا تستخدمها.</li>
+                <li data-i18n="ch8_iot5">أزل الأجهزة القديمة المهجورة من الشبكة.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c8img5.jpg" alt="أجهزة إنترنت الأشياء والراوتر">
+            </div>
+        </section>
+
+        <!-- 6. خامساً: عند بيع الجهاز أو التخلص منه والخلاصة -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch8Title6">خامساً: عند بيع الجهاز أو التخلص منه</h2>
+            <ul class="custom-list">
+                <li data-i18n="ch8_ds1">خذ نسخة احتياطية من بياناتك.</li>
+                <li data-i18n="ch8_ds2">سجّل الخروج من جميع الحسابات وأزل الجهاز من حساباتك.</li>
+                <li data-i18n="ch8_ds3">شفّر الجهاز قبل المسح إن أمكن، ثم نفّذ إعادة ضبط المصنع.</li>
+                <li data-i18n="ch8_ds4">أزل بطاقات الذاكرة وبطاقة الشريحة.</li>
+                <li data-i18n="ch8_ds5">في الأقراص القديمة، استخدم المسح الآمن أو الإتلاف المادي.</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-right: 4px solid #38bdf8; border-radius: 6px; margin-top: 20px;" data-i18n="ch8Summary">
+                <strong>خلاصة:</strong> أمن الأجهزة لا يحتاج إلى خبرة متقدمة، بل إلى عادات بسيطة ومنتظمة: تحديث دائم، وحماية مفعّلة، وحذر عند التثبيت والفتح، وتأمين للجهاز نفسه من القفل إلى التشفير. وكل خطوة صغيرة تضيف طبقة حماية تجعل الجهاز هدفاً أصعب على المهاجم.
+            </p>
+            <div class="media-box">
+                <img src="c8img6.jpg" alt="عند بيع الجهاز أو التخلص منه وخلاصة أمن الأجهزة">
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0; display: flex; justify-content: space-between; gap: 15px;">
+            <a href="chapter7.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto; background: #334155; color: #f8fafc;" data-i18n="prevChapterBtn">⬅️ العودة للفصل السابع</a>
+            <a href="chapter9.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto;" data-i18n="nextChapterBtn">الانتقال للفصل التاسع: الذكاء الاصطناعي والأمن السيبراني ➡️</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footerText">جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني</p>
+    </footer>
+
+    <script>
+        let currentLang = localStorage.getItem('cyberLang') || 'ar';
+
+        const ch8Translations = {
+            ar: {
+                backHome: "🏠 العودة للرئيسية",
+                mainTitle: "نظام التوعية والتدريب في الأمن السيبراني",
+                ch8SubTitle: "الفصل الثامن: أمن الأجهزة - حماية الحواسيب والهواتف والراوتر وأجهزة إنترنت الأشياء",
+                ch8Title1: "لماذا يهمّ أمن الأجهزة؟",
+                ch8Text1: "الأجهزة التي نستخدمها يومياً، مثل الحاسوب والهاتف واللوحي والراوتر وحتى الساعات الذكية، هي بوابتنا إلى كل ما نملكه رقمياً. فإذا اخترق المهاجم جهازاً واحداً، قد يصل إلى حساباتك وصورك ورسائلك وبياناتك المصرفية. وكثير من الاختراقات لا تحتاج إلى مهارات معقدة، بل تستغل جهازاً قديماً غير محدَّث أو إعداداً ضعيفاً أهمله صاحبه.",
+                ch8Title2: "أولاً: التحديثات الأمنية",
+                ch8SubImp: "ما أهميتها؟",
+                ch8TextImp: "البرامج تحتوي أحياناً على ثغرات، أي أخطاء في التصميم يمكن استغلالها لاختراق الجهاز. وعندما تكتشفها الشركات تصدر تحديثات تسدّها. وبمجرد إعلان الثغرة يبدأ المهاجمون بالبحث عن الأجهزة التي لم تُحدَّث بعد، فكل يوم تأخير يزيد المخاطرة.",
+                ch8SubWhatUpd: "ما الذي يجب تحديثه؟",
+                ch8_wu1: "نظام التشغيل (ويندوز، أندرويد، iOS، لينكس، macOS)",
+                ch8_wu2: "المتصفح وإضافاته",
+                ch8_wu3: "التطبيقات والبرامج المثبّتة",
+                ch8_wu4: "برامج التشغيل (Drivers) ونظام الراوتر (Firmware)",
+                ch8_wu5: "برنامج الحماية نفسه وقاعدة بياناته",
+                ch8SubTipsUpd: "نصائح عملية:",
+                ch8_tu1: "فعّل التحديث التلقائي حيثما أمكن.",
+                ch8_tu2: "لا تؤجل إعادة التشغيل المطلوبة لإكمال التحديث أياماً طويلة.",
+                ch8_tu3: "حمّل التحديثات من المصادر الرسمية فقط (متجر التطبيقات أو موقع الشركة المصنّعة)، وتجنّب \"التحديثات\" التي تصلك عبر روابط في رسائل أو إعلانات منبثقة.",
+                ch8_tu4: "أزل البرامج التي لم تعد مدعومة أو لا تحتاج إليها.",
+                ch8_tu5: "إذا انتهى دعم جهازك أو نظامك (لم تعد الشركة تصدر له تحديثات)، ففكّر في الترقية لأنه يصبح هدفاً سهلاً.",
+                ch8_tu6: "تحقق دورياً من تحديثات الأجهزة المنسية مثل الراوتر والكاميرات الذكية والتلفاز الذكي.",
+                ch8Title3: "ثانياً: مكافحة البرمجيات الخبيثة",
+                ch8SubAntivirus: "استخدم برنامج حماية موثوقاً:",
+                ch8_av1: "يكفي في الغالب الاعتماد على برنامج واحد جيد، مثل حماية ويندوز المدمجة (Microsoft Defender) أو حلول موثوقة معروفة. وتشغيل عدة برامج حماية معاً قد يسبب تعارضاً وبطئاً.",
+                ch8_av2: "فعّل الحماية في الوقت الفعلي (Real-time Protection).",
+                ch8_av3: "حدّث قاعدة بيانات البرنامج باستمرار.",
+                ch8_av4: "أجرِ فحصاً شاملاً بين وقت وآخر، وافحص الوسائط الخارجية (فلاش، أقراص) قبل فتحها.",
+                ch8SubBehaviors: "سلوكيات تقلل الإصابة:",
+                ch8_bh1: "لا تثبّت برامج من مصادر غير موثوقة أو نسخاً مقرصنة.",
+                ch8_bh2: "لا تفتح مرفقات أو روابط من رسائل غير متوقعة.",
+                ch8_bh3: "تجنّب النقر على الإعلانات المنبثقة التي تدّعي أن جهازك مصاب.",
+                ch8_bh4: "انتبه لامتدادات الملفات المزدوجة (مثل ملف يبدو صورة وهو برنامج تنفيذي).",
+                ch8_bh5: "اقرأ الصلاحيات التي يطلبها التطبيق قبل الموافقة عليها، وارفض ما لا يتعلق بوظيفته.",
+                ch8_bh6: "لا تعطّل برنامج الحماية لتشغيل برنامج ما إلا إذا كنت متأكداً تماماً من مصدره.",
+                ch8SubSigns: "علامات قد تدل على إصابة جهازك:",
+                ch8_sg1: "بطء مفاجئ أو سخونة غير معتادة",
+                ch8_sg2: "نفاد غير مبرر في البطارية أو استهلاك البيانات",
+                ch8_sg3: "ظهور برامج أو إضافات لم تثبّتها",
+                ch8_sg4: "تغيّر الصفحة الرئيسية أو محرك البحث في المتصفح",
+                ch8_sg5: "رسائل أو إعلانات تظهر باستمرار",
+                ch8_sg6: "تعطّل برنامج الحماية أو تغيّر إعداداته",
+                ch8SubSusp: "ماذا تفعل عند الشك بالإصابة؟",
+                ch8_sp1: "افصل الجهاز عن الإنترنت.",
+                ch8_sp2: "شغّل فحصاً كاملاً ببرنامج الحماية.",
+                ch8_sp3: "أزل أي برامج مشبوهة.",
+                ch8_sp4: "غيّر كلمات المرور من جهاز آخر نظيف.",
+                ch8_sp5: "إذا استمرت المشكلة، أعد ضبط الجهاز أو تثبيت النظام من جديد بعد أخذ نسخة احتياطية سليمة.",
+                ch8Title4: "ثالثاً: تأمين الأجهزة الشخصية",
+                ch8SubLock: "1. قفل الشاشة:",
+                ch8_lk1: "استخدم رمزاً قوياً (6 أرقام فأكثر) أو كلمة مرور أو بصمة أو بصمة وجه.",
+                ch8_lk2: "اضبط القفل التلقائي بعد وقت قصير من عدم الاستخدام.",
+                ch8_lk3: "تجنّب الأنماط والرموز السهلة التخمين مثل تاريخ الميلاد أو 123456.",
+                ch8SubEnc: "2. تشفير الجهاز:",
+                ch8_ec1: "فعّل تشفير القرص (BitLocker في ويندوز، وتشفير الجهاز في أندرويد وiOS)، فإذا ضاع الجهاز أو سُرق بقيت بياناتك غير مقروءة.",
+                ch8SubAcc: "3. حسابات الاستخدام:",
+                ch8_ac1: "استخدم حساباً عادياً للعمل اليومي وليس حساب المدير، وأعطِ صلاحيات المدير فقط عند الحاجة.",
+                ch8_ac2: "أنشئ حساباً منفصلاً لكل شخص يستخدم الجهاز.",
+                ch8SubFw: "4. جدار الحماية:",
+                ch8_fw1: "أبقِ جدار حماية النظام مفعّلاً.",
+                ch8SubPhys: "5. الحماية المادية:",
+                ch8_ph1: "لا تترك جهازك دون مراقبة في الأماكن العامة.",
+                ch8_ph2: "أقفل الشاشة عند مغادرة مكانك.",
+                ch8_ph3: "لا تشحن جهازك من منافذ شحن عامة مجهولة إلا بكابل أو وصلة تمنع نقل البيانات.",
+                ch8_ph4: "لا توصّل أقراص فلاش وجدتها أو أُعطيت لك من مجهول.",
+                ch8SubFind: "6. تتبّع الجهاز ومسحه عن بُعد:",
+                ch8_fn1: "فعّل ميزة \"العثور على جهازي\"، لتحدد موقعه وتقفله أو تمسح بياناته إذا فُقد.",
+                ch8SubConn: "7. الاتصالات:",
+                ch8_cn1: "أوقف البلوتوث والواي فاي والمشاركة (AirDrop وغيرها) عندما لا تحتاج إليها.",
+                ch8_cn2: "تجنّب الاتصال التلقائي بالشبكات العامة المفتوحة.",
+                ch8_cn3: "استخدم VPN موثوقاً عند الاتصال بشبكات عامة.",
+                ch8SubApps: "8. التطبيقات:",
+                ch8_ap1: "حمّل التطبيقات من المتاجر الرسمية فقط.",
+                ch8_ap2: "راجع قائمة التطبيقات دورياً وأزل ما لا تستخدمه.",
+                ch8_ap3: "راجع الصلاحيات الممنوحة (الكاميرا والميكروفون والموقع وجهات الاتصال) وسحبها عند عدم الحاجة.",
+                ch8SubBrowser: "9. المتصفح:",
+                ch8_br1: "أبقِه محدّثاً وقلّل الإضافات إلى الضرورية الموثوقة فقط.",
+                ch8_br2: "لا تحفظ كلمات المرور في المتصفح إن لم يكن محمياً بكلمة مرور رئيسية، والأفضل استخدام مدير كلمات مرور.",
+                ch8_br3: "انتبه لتحذيرات المواقع غير الآمنة، وتأكد من وجود القفل وبروتوكول HTTPS.",
+                ch8SubBk: "10. النسخ الاحتياطي:",
+                ch8_bk1: "احتفظ بنسخة احتياطية منتظمة من بياناتك، لتستعيدها إن ضاع الجهاز أو أصيب.",
+                ch8Title5: "رابعاً: أجهزة إنترنت الأشياء والراوتر",
+                ch8Text5: "الكاميرات الذكية والتلفاز والأجهزة المنزلية والراوتر كلها أجهزة متصلة بالإنترنت، ويغفل كثيرون عن تأمينها:",
+                ch8_iot1: "غيّر كلمات المرور الافتراضية فوراً.",
+                ch8_iot2: "حدّث نظامها دورياً.",
+                ch8_iot3: "ضعها على شبكة منفصلة (شبكة الضيوف) إن أمكن.",
+                ch8_iot4: "عطّل الميزات والخدمات التي لا تستخدمها.",
+                ch8_iot5: "أزل الأجهزة القديمة المهجورة من الشبكة.",
+                ch8Title6: "خامساً: عند بيع الجهاز أو التخلص منه",
+                ch8_ds1: "خذ نسخة احتياطية من بياناتك.",
+                ch8_ds2: "سجّل الخروج من جميع الحسابات وأزل الجهاز من حساباتك.",
+                ch8_ds3: "شفّر الجهاز قبل المسح إن أمكن، ثم نفّذ إعادة ضبط المصنع.",
+                ch8_ds4: "أزل بطاقات الذاكرة وبطاقة الشريحة.",
+                ch8_ds5: "في الأقراص القديمة، استخدم المسح الآمن أو الإتلاف المادي.",
+                ch8Summary: "خلاصة: أمن الأجهزة لا يحتاج إلى خبرة متقدمة، بل إلى عادات بسيطة ومنتظمة: تحديث دائم، وحماية مفعّلة، وحذر عند التثبيت والفتح، وتأمين للجهاز نفسه من القفل إلى التشفير. وكل خطوة صغيرة تضيف طبقة حماية تجعل الجهاز هدفاً أصعب على المهاجم.",
+                prevChapterBtn: "⬅️ العودة للفصل السابع",
+                nextChapterBtn: "الانتقال للفصل التاسع: الذكاء الاصطناعي والأمن السيبراني ➡️",
+                footerText: "جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني"
+            },
+            en: {
+                backHome: "🏠 Back to Home",
+                mainTitle: "Cybersecurity Awareness and Training System",
+                ch8SubTitle: "Chapter 8: Device Security - Protecting computers, phones, routers, and IoT devices",
+                ch8Title1: "Why Does Device Security Matter?",
+                ch8Text1: "The devices we use daily—such as computers, phones, tablets, routers, and even smartwatches—are our gateway to everything we own digitally. If an attacker compromises a single device, they may reach your accounts, photos, messages, and banking data. Many breaches do not require complex skills; they exploit an outdated device or a weak setting left unattended.",
+                ch8Title2: "First: Security Updates",
+                ch8SubImp: "Why Are They Important?",
+                ch8TextImp: "Software sometimes contains vulnerabilities—design flaws that can be exploited to breach a device. When companies discover them, they release updates to patch them. Once a vulnerability is announced, attackers start scanning for unpatched devices, so every day of delay increases risk.",
+                ch8SubWhatUpd: "What Needs to Be Updated?",
+                ch8_wu1: "Operating system (Windows, Android, iOS, Linux, macOS)",
+                ch8_wu2: "Browser and its extensions",
+                ch8_wu3: "Installed applications and software",
+                ch8_wu4: "Drivers and router firmware",
+                ch8_wu5: "The security software itself and its definitions database",
+                ch8SubTipsUpd: "Practical Tips:",
+                ch8_tu1: "Enable automatic updates wherever possible.",
+                ch8_tu2: "Do not delay required restarts to finish updates for days.",
+                ch8_tu3: "Download updates only from official sources (app store or manufacturer website), and avoid 'updates' arriving via links in messages or pop-up ads.",
+                ch8_tu4: "Remove software that is no longer supported or no longer needed.",
+                ch8_tu5: "If your device or OS reaches end of support (no longer receiving updates), consider upgrading as it becomes an easy target.",
+                ch8_tu6: "Periodically check updates for forgotten devices such as routers, smart cameras, and smart TVs.",
+                ch8Title3: "Second: Malware Protection",
+                ch8SubAntivirus: "Use Trusted Security Software:",
+                ch8_av1: "Relying on one good program—such as built-in Microsoft Defender or well-known trusted solutions—is usually enough. Running multiple antivirus programs together can cause conflicts and slowdowns.",
+                ch8_av2: "Enable Real-time Protection.",
+                ch8_av3: "Keep the program's definitions database continuously updated.",
+                ch8_av4: "Run a full scan periodically, and scan external media (USB drives, disks) before opening them.",
+                ch8SubBehaviors: "Behaviors That Reduce Infection:",
+                ch8_bh1: "Do not install software from untrusted sources or pirated copies.",
+                ch8_bh2: "Do not open attachments or links from unexpected messages.",
+                ch8_bh3: "Avoid clicking pop-up ads claiming your device is infected.",
+                ch8_bh4: "Watch out for double file extensions (such as a file looking like an image that is actually an executable).",
+                ch8_bh5: "Read permissions requested by an app before approving, and deny anything unrelated to its function.",
+                ch8_bh6: "Do not disable security software to run a program unless you are completely certain of its source.",
+                ch8SubSigns: "Signs Your Device May Be Infected:",
+                ch8_sg1: "Sudden slowness or unusual overheating",
+                ch8_sg2: "Unexplained battery drain or data usage",
+                ch8_sg3: "Appearance of programs or extensions you did not install",
+                ch8_sg4: "Changes to your browser homepage or search engine",
+                ch8_sg5: "Messages or ads appearing constantly",
+                ch8_sg6: "Security software disabled or settings altered",
+                ch8SubSusp: "What to Do If You Suspect Infection:",
+                ch8_sp1: "Disconnect the device from the internet.",
+                ch8_sp2: "Run a full scan with your security software.",
+                ch8_sp3: "Remove any suspicious programs.",
+                ch8_sp4: "Change passwords from another clean device.",
+                ch8_sp5: "If the issue persists, factory reset or reinstall the OS after taking a clean backup.",
+                ch8Title4: "Third: Securing Personal Devices",
+                ch8SubLock: "1. Screen Lock:",
+                ch8_lk1: "Use a strong PIN (6 digits or more), password, fingerprint, or face unlock.",
+                ch8_lk2: "Set auto-lock after a short period of inactivity.",
+                ch8_lk3: "Avoid easily guessed patterns and codes like birthdates or 123456.",
+                ch8SubEnc: "2. Device Encryption:",
+                ch8_ec1: "Enable disk/device encryption (BitLocker on Windows, device encryption on Android and iOS) so your data remains unreadable if lost or stolen.",
+                ch8SubAcc: "3. User Accounts:",
+                ch8_ac1: "Use a standard account for daily work rather than an administrator account, granting admin privileges only when needed.",
+                ch8_ac2: "Create a separate account for each person using the device.",
+                ch8SubFw: "4. Firewall:",
+                ch8_fw1: "Keep the system firewall enabled.",
+                ch8SubPhys: "5. Physical Security:",
+                ch8_ph1: "Do not leave your device unattended in public places.",
+                ch8_ph2: "Lock the screen when stepping away.",
+                ch8_ph3: "Do not charge your device at unknown public charging ports except with a cable or adapter that blocks data transfer.",
+                ch8_ph4: "Do not plug in found USB drives or drives given by unknown people.",
+                ch8SubFind: "6. Device Tracking and Remote Wipe:",
+                ch8_fn1: "Enable 'Find My Device' so you can locate, lock, or wipe it if lost.",
+                ch8SubConn: "7. Connections:",
+                ch8_cn1: "Turn off Bluetooth, Wi-Fi, and sharing features (like AirDrop) when not needed.",
+                ch8_cn2: "Avoid auto-connecting to open public networks.",
+                ch8_cn3: "Use a trusted VPN when connecting to public networks.",
+                ch8SubApps: "8. Applications:",
+                ch8_ap1: "Download apps only from official stores.",
+                ch8_ap2: "Periodically review your app list and remove unused ones.",
+                ch8_ap3: "Review granted permissions (camera, microphone, location, contacts) and revoke them when unneeded.",
+                ch8SubBrowser: "9. Browser:",
+                ch8_br1: "Keep it updated and limit extensions to necessary, trusted ones only.",
+                ch8_br2: "Do not save passwords in the browser unless protected by a master password; using a password manager is better.",
+                ch8_br3: "Watch for unsafe site warnings and check for the lock icon and HTTPS.",
+                ch8SubBk: "10. Backup:",
+                ch8_bk1: "Keep a regular backup of your data so you can restore it if the device is lost or infected.",
+                ch8Title5: "Fourth: IoT Devices and Routers",
+                ch8Text5: "Smart cameras, TVs, home appliances, and routers are all connected to the internet, and many people overlook securing them:",
+                ch8_iot1: "Change default passwords immediately.",
+                ch8_iot2: "Update their firmware/system periodically.",
+                ch8_iot3: "Place them on a separate network (guest network) if possible.",
+                ch8_iot4: "Disable unused features and services.",
+                ch8_iot5: "Remove old or abandoned devices from the network.",
+                ch8Title6: "Fifth: Selling or Disposing of a Device",
+                ch8_ds1: "Back up your data.",
+                ch8_ds2: "Sign out of all accounts and remove the device from your accounts.",
+                ch8_ds3: "Encrypt the device before wiping if possible, then perform a factory reset.",
+                ch8_ds4: "Remove memory cards and SIM cards.",
+                ch8_ds5: "For old drives, use secure wipe or physical destruction.",
+                ch8Summary: "Summary: Device security does not require advanced expertise, only simple, regular habits: continuous updates, active protection, caution when installing or opening files, and securing the device itself from lock screen to encryption. Every small step adds a layer of protection that makes the device a harder target for attackers.",
+                prevChapterBtn: "⬅️ Back to Chapter 7",
+                nextChapterBtn: "Proceed to Chapter 9: AI & Cybersecurity ➡️",
+                footerText: "All Rights Reserved © 2027 | Cybersecurity Awareness and Training System"
+            }
+        };
+
+        function toggleChapterLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            localStorage.setItem('cyberLang', currentLang);
+            const htmlRoot = document.getElementById('htmlRoot');
+            htmlRoot.setAttribute('lang', currentLang);
+            htmlRoot.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (ch8Translations[currentLang][key]) {
+                    el.innerText = ch8Translations[currentLang][key];
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (currentLang === 'en') {
+                toggleChapterLanguage();
+                currentLang = 'en';
+            }
+            if (localStorage.getItem('cyberThemeMode') === 'light') {
+                document.body.classList.add('light-mode');
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

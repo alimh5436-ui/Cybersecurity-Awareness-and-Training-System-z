@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ch7PageTitle">نظام التوعية والتدريب في الأمن السيبراني - الفصل السابع</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slide-in-right {
+            animation: slideRight 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+        @keyframes slideRight {
+            0% { opacity: 0; transform: translateX(60px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+        .media-box { text-align: center; margin: 25px 0; }
+        .media-box img {
+            max-width: 100%; height: auto; border-radius: 12px;
+            border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .content-paragraph { color: #e2e8f0; font-size: 1.05rem; line-height: 1.8; margin-bottom: 15px; }
+        body.light-mode .content-paragraph { color: #0f172a !important; font-weight: 500; }
+
+        .sub-heading { color: #38bdf8; font-size: 1.25rem; margin: 20px 0 10px 0; }
+        body.light-mode .sub-heading { color: #2563eb !important; }
+
+        .custom-list { list-style: none; padding-right: 0; margin-bottom: 20px; }
+        .custom-list li { position: relative; padding-right: 25px; margin-bottom: 12px; color: #cbd5e1; line-height: 1.7; }
+        body.light-mode .custom-list li { color: #1e293b !important; font-weight: 500; }
+        .custom-list li::before { content: "🔹"; position: absolute; right: 0; top: 2px; }
+
+        body.light-mode .intro-card { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box h3, body.light-mode .feature-box p { color: #0f172a !important; }
+        body.light-mode .centered-title { color: #2563eb !important; }
+    </style>
+</head>
+<body>
+
+    <!-- أدوات التحكم العلوية -->
+    <div class="top-controls">
+        <a href="index.html" class="lang-switch-btn" style="text-decoration: none;" onclick="localStorage.setItem('cyberBackupEnabled', 'true');" data-i18n="backHome">🏠 العودة للرئيسية</a>
+        <button class="lang-switch-btn" onclick="toggleChapterLanguage()">🌐 EN / AR</button>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="header slide-in-right">
+        <h1 class="main-title" data-i18n="mainTitle">نظام التوعية والتدريب في الأمن السيبراني</h1>
+        <p class="subtitle" data-i18n="ch7SubTitle">الفصل السابع: النسخ الاحتياطي واستعادة البيانات - حماية المعلومات واختبار الجاهزية للطوارئ</p>
+    </header>
+
+    <main class="main-content slide-in-right">
+
+        <!-- 1. ما هو النسخ الاحتياطي ولماذا نحتاجه؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title1">ما هو النسخ الاحتياطي ولماذا نحتاجه؟</h2>
+            <p class="content-paragraph" data-i18n="ch7Text1">
+                النسخ الاحتياطي (Backup) هو إنشاء نسخة إضافية من بياناتك وحفظها في مكان منفصل، لتعود إليها عند فقدان الأصل. وهو خط الدفاع الأخير: إذا فشلت كل وسائل الحماية الأخرى، تبقى النسخة الاحتياطية هي ما ينقذك.
+            </p>
+            <h3 class="sub-heading" data-i18n="ch7SubWhy">لماذا نحتاج إليه؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_why1">هجمات الفدية التي تشفّر الملفات وتطلب مالاً لإعادتها.</li>
+                <li data-i18n="ch7_why2">تعطّل القرص الصلب أو الجهاز فجأة.</li>
+                <li data-i18n="ch7_why3">الحذف بالخطأ أو الكتابة فوق ملف مهم.</li>
+                <li data-i18n="ch7_why4">السرقة أو فقدان الجهاز.</li>
+                <li data-i18n="ch7_why5">الحرائق والفيضانات وانقطاع الكهرباء المفاجئ.</li>
+                <li data-i18n="ch7_why6">الإصابة بالفيروسات التي تتلف الملفات أو النظام.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c7img1.jpg" alt="ما هو النسخ الاحتياطي ولماذا نحتاجه">
+            </div>
+        </section>
+
+        <!-- 2. أولاً: ما الذي نحتفظ بنسخة منه؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title2">أولاً: ما الذي نحتفظ بنسخة منه؟</h2>
+            <p class="content-paragraph" data-i18n="ch7Text2">
+                لا تنسخ كل شيء عشوائياً. ابدأ بتحديد ما يستحق الحماية:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch7_what1"><strong>الوثائق والملفات الشخصية والرسمية.</strong></li>
+                <li data-i18n="ch7_what2"><strong>الصور والفيديوهات التي لا يمكن تعويضها.</strong></li>
+                <li data-i18n="ch7_what3"><strong>المشاريع والأبحاث وأعمال الدراسة أو العمل.</strong></li>
+                <li data-i18n="ch7_what4"><strong>قواعد البيانات وملفات المواقع إن كان لديك موقع.</strong></li>
+                <li data-i18n="ch7_what5"><strong>إعدادات البرامج والمفاتيح ورموز الاسترداد المهمة.</strong></li>
+                <li data-i18n="ch7_what6"><strong>جهات الاتصال والرسائل والبريد المهم.</strong></li>
+            </ul>
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 12px; border-right: 4px solid #38bdf8; border-radius: 6px;" data-i18n="ch7WhatRule">
+                <strong>والقاعدة:</strong> اسأل نفسك <em>"ماذا لو اختفى هذا الملف غداً؟"</em>. إن كانت الإجابة مؤلمة، فيجب أن تكون له نسخة احتياطية.
+            </p>
+            <div class="media-box">
+                <img src="c7img2.jpg" alt="ما الذي نحتفظ بنسخة منه">
+            </div>
+        </section>
+
+        <!-- 3. ثانياً: قاعدة 3-2-1 الذهبية للنسخ الاحتياطي -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title3">ثانياً: قاعدة 3-2-1 الذهبية للنسخ الاحتياطي</h2>
+            <ul class="custom-list">
+                <li data-i18n="ch7_r1"><strong>3 نسخ من بياناتك</strong> (الأصل ونسختان احتياطيتان).</li>
+                <li data-i18n="ch7_r2"><strong>على 2 نوعين مختلفين من وسائط التخزين</strong> (مثل القرص الداخلي وقرص خارجي).</li>
+                <li data-i18n="ch7_r3"><strong>مع نسخة 1 واحدة على الأقل في مكان بعيد خارج الجهاز</strong> (تخزين سحابي أو قرص في مكان آخر).</li>
+            </ul>
+            <h3 class="sub-heading" data-i18n="ch7Sub32110">ويمكن تطويرها إلى 3-2-1-1-0:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_r4"><strong>نسخة واحدة غير متصلة بالشبكة أو غير قابلة للتعديل</strong> (Offline أو Immutable)، تحميك من الفدية.</li>
+                <li data-i18n="ch7_r5"><strong>صفر أخطاء عند اختبار الاستعادة.</strong></li>
+            </ul>
+            <div class="media-box">
+                <img src="c7img3.jpg" alt="قاعدة 3-2-1 الذهبية للنسخ الاحتياطي">
+            </div>
+        </section>
+
+        <!-- 4. ثالثاً ورابعاً: أنواع النسخ الاحتياطي وأين نخزنه؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title4">ثالثاً ورابعاً: أنواع النسخ الاحتياطي وأين نخزنه؟</h2>
+
+            <h3 class="sub-heading" data-i18n="ch7SubTypes">ثالثاً: أنواع النسخ الاحتياطي</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_t1"><strong>النسخ الكامل (Full):</strong> نسخة من كل البيانات المختارة. أسهل في الاستعادة لكنه يستهلك مساحة ووقتاً أكبر.</li>
+                <li data-i18n="ch7_t2"><strong>النسخ التزايدي (Incremental):</strong> ينسخ فقط ما تغيّر منذ آخر نسخة من أي نوع. سريع ويوفر المساحة، لكن الاستعادة تحتاج إلى سلسلة النسخ كلها.</li>
+                <li data-i18n="ch7_t3"><strong>النسخ التفاضلي (Differential):</strong> ينسخ ما تغيّر منذ آخر نسخة كاملة. أسرع في الاستعادة من التزايدي، لكنه يكبر مع الوقت.</li>
+            </ul>
+            <p class="content-paragraph" data-i18n="ch7Strategy">
+                <strong>الاستراتيجية الشائعة:</strong> نسخة كاملة أسبوعياً، مع نسخ تزايدية أو تفاضلية يومياً.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch7SubWhere">رابعاً: أين نخزّن النسخ؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_w1"><strong>قرص خارجي (HDD/SSD):</strong> رخيص وسريع، لكنه معرّض للضياع والتلف ويجب فصله بعد النسخ.</li>
+                <li data-i18n="ch7_w2"><strong>وحدة تخزين متصلة بالشبكة (NAS):</strong> مناسبة للبيوت والمكاتب الصغيرة وتتيح النسخ التلقائي.</li>
+                <li data-i18n="ch7_w3"><strong>التخزين السحابي:</strong> يحميك من الحرائق والسرقة، وتصل إليه من أي مكان. اختر مزوّداً موثوقاً وفعّل حماية الحساب بخطوتين وشفّر الملفات الحساسة قبل رفعها.</li>
+                <li data-i18n="ch7_w4"><strong>وسائط للأرشفة الطويلة:</strong> مثل الأقراص البصرية الجيدة أو الأشرطة، للبيانات التي لا تتغير.</li>
+            </ul>
+            <p class="content-paragraph" data-i18n="ch7WhereTip">
+                <strong>نصيحة:</strong> لا تعتمد على وسيلة واحدة. القرص الخارجي وحده قد يتعطل، والسحابة وحدها قد تتأثر بتعطل الحساب أو الاشتراك.
+            </p>
+            <div class="media-box">
+                <img src="c7img4.jpg" alt="أنواع النسخ الاحتياطي وأماكن التخزين">
+            </div>
+        </section>
+
+        <!-- 5. خامساً وسادساً: خطوات إعداد النسخ الاحتياطي واختبار الاستعادة -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title5">خامساً وسادساً: خطوات إعداد النسخ الاحتياطي واختبار الاستعادة</h2>
+
+            <h3 class="sub-heading" data-i18n="ch7SubSteps">خامساً: خطوات إعداد نسخ احتياطية ناجحة</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_st1">حدّد البيانات المهمة وأولوياتها.</li>
+                <li data-i18n="ch7_st2">اختر الوسائط والأماكن المناسبة بحسب قاعدة 3-2-1.</li>
+                <li data-i18n="ch7_st3">حدّد وتيرة النسخ: يومي للبيانات التي تتغير باستمرار، وأسبوعي أو شهري لما يتغير قليلاً.</li>
+                <li data-i18n="ch7_st4">أتمت العملية باستخدام أدوات النسخ المدمجة في النظام أو برامج موثوقة، لأن الاعتماد على التذكّر اليدوي يؤدي إلى النسيان.</li>
+                <li data-i18n="ch7_st5">شفّر النسخ الاحتياطية، واحفظ كلمة سر التشفير في مكان آمن. فضياعها يعني ضياع النسخ.</li>
+                <li data-i18n="ch7_st6">افصل النسخة الخارجية عن الجهاز بعد انتهاء النسخ، حتى لا تصل إليها الفدية أو الفيروسات.</li>
+                <li data-i18n="ch7_st7">أبقِ إصدارات متعددة من النسخ (ليوم أمس، وأسبوع مضى، وشهر مضى)، فقد تكتشف الإصابة متأخراً ويكون آخر إصدار قد تضرر.</li>
+                <li data-i18n="ch7_st8">وثّق خطتك: ماذا تنسخ، ومتى، وأين، وكيف تستعيده.</li>
+                <li data-i18n="ch7_st9">راقب نجاح العمليات وراجع تقارير النسخ.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch7SubTest">سادساً: اختبار الاستعادة</h3>
+            <p class="content-paragraph" data-i18n="ch7TextTestIntro">
+                النسخة الاحتياطية التي لم تُجرَّب لا يمكن الوثوق بها. فكثيراً ما يكتشف الناس وقت الأزمة أن النسخة تالفة أو ناقصة أو لا يمكن فتحها.
+            </p>
+            <p class="content-paragraph" data-i18n="ch7TextTestHow">
+                <strong>كيف تختبر الاستعادة؟</strong>
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch7_ts1">اختر ملفات عشوائية من النسخة الاحتياطية واستعدها إلى مكان مؤقت.</li>
+                <li data-i18n="ch7_ts2">افتحها وتأكد من سلامتها وأنها كاملة.</li>
+                <li data-i18n="ch7_ts3">جرّب بين فترة وأخرى استعادة مجلد كامل أو جهاز كامل على جهاز تجريبي.</li>
+                <li data-i18n="ch7_ts4">قِس الوقت الذي تستغرقه الاستعادة. فإذا احتاجت يومين وأنت تحتاج البيانات في ساعتين، يجب تغيير الخطة.</li>
+                <li data-i18n="ch7_ts5">دوّن أي مشكلة وصحّحها فوراً.</li>
+                <li data-i18n="ch7_ts6">كرّر الاختبار بصورة دورية (مثلاً كل ثلاثة أشهر).</li>
+            </ul>
+            <div class="media-box">
+                <img src="c7img5.jpg" alt="إعداد النسخ الاحتياطي واختبار الاستعادة">
+            </div>
+        </section>
+
+        <!-- 6. سابعاً: خطة الاستعادة في الطوارئ وتجنب الأخطاء الشائعة والنصائح والخلاصة -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch7Title6">سابعاً: خطة الاستعادة في الطوارئ وتجنب الأخطاء الشائعة</h2>
+
+            <h3 class="sub-heading" data-i18n="ch7SubPlan">خطة الاستعادة في الحالات الطارئة</h3>
+            <p class="content-paragraph" data-i18n="ch7TextPlanIntro">
+                الاستعداد المسبق يحوّل الكارثة إلى إزعاج مؤقت. حدّد قبل وقوع المشكلة:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch7_rpo"><strong>RPO (نقطة الاستعادة المقبولة):</strong> أقصى مقدار من البيانات يمكنك تحمّل فقدانه. فإن كنت تنسخ يومياً، فقد تخسر حتى 24 ساعة من العمل.</li>
+                <li data-i18n="ch7_rto"><strong>RTO (زمن الاستعادة المقبول):</strong> أقصى مدة يمكنك تحمّل توقف الخدمة أو الجهاز خلالها.</li>
+            </ul>
+            <p class="content-paragraph" data-i18n="ch7TextEmerSteps">
+                <strong>خطوات التصرف عند الطوارئ:</strong>
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch7_em1">حدّد ما حدث: عطل أم حذف خاطئ أم إصابة بفيروس أم فدية؟</li>
+                <li data-i18n="ch7_em2">اعزل الجهاز المتأثر عن الشبكة والإنترنت وعن وسائط النسخ الاحتياطي فوراً.</li>
+                <li data-i18n="ch7_em3">لا تحذف ولا تعدّل شيئاً قبل أن تفهم ما حدث.</li>
+                <li data-i18n="ch7_em4">تأكد من نظافة الجهاز أو أعد تثبيت النظام قبل الاستعادة، وإلا عادت الإصابة مع الملفات المستعادة.</li>
+                <li data-i18n="ch7_em5">اختر أحدث نسخة سليمة، وتحقق أنها سابقة لوقت الإصابة.</li>
+                <li data-i18n="ch7_em6">استعد الأنظمة والبيانات الأهم أولاً، ثم بقية الملفات.</li>
+                <li data-i18n="ch7_em7">تحقق من سلامة البيانات المستعادة وعمل التطبيقات.</li>
+                <li data-i18n="ch7_em8">غيّر كلمات المرور، وابحث عن سبب المشكلة وعالجه كي لا تتكرر.</li>
+                <li data-i18n="ch7_em9">وثّق الحادثة ودروسها وحدّث خطتك.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch7SubMistakes">أخطاء شائعة يجب تجنّبها</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_ms1">ترك القرص الخارجي موصولاً بالجهاز طوال الوقت.</li>
+                <li data-i18n="ch7_ms2">الاكتفاء بنسخة واحدة في المكان نفسه.</li>
+                <li data-i18n="ch7_ms3">عدم اختبار الاستعادة أبداً.</li>
+                <li data-i18n="ch7_ms4">نسيان كلمة سر التشفير.</li>
+                <li data-i18n="ch7_ms5">النسخ يدوياً بلا جدول فتُنسى لأسابيع.</li>
+                <li data-i18n="ch7_ms6">ظن أن المزامنة السحابية (مثل مجلد مزامَن تلقائياً) هي نسخ احتياطي. فالمزامنة تنقل الحذف والتشفير الضار إلى السحابة أيضاً، أما النسخ الاحتياطي الحقيقي فيحتفظ بإصدارات قديمة.</li>
+                <li data-i18n="ch7_ms7">الاحتفاظ بالنسخ مدة قصيرة جداً.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch7SubTips">نصائح سريعة للأفراد</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch7_tp1">خصّص قرصاً خارجياً للنسخ فقط ولا تستخدمه في غير ذلك.</li>
+                <li data-i18n="ch7_tp2">فعّل النسخ التلقائي المدمج في هاتفك وجهازك.</li>
+                <li data-i18n="ch7_tp3">ضع تذكيراً شهرياً لاختبار استعادة بعض الملفات.</li>
+                <li data-i18n="ch7_tp4">احفظ نسخة من أهم وثائقك وصورك في السحابة وأخرى في قرص خارجي.</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-right: 4px solid #38bdf8; border-radius: 6px; margin-top: 20px;" data-i18n="ch7Summary">
+                <strong>خلاصة:</strong> النسخ الاحتياطي ليس رفاهية بل تأمين على بياناتك. نسخ منتظم وفق قاعدة 3-2-1، ونسخة معزولة عن الشبكة، وتشفير، واختبار دوري للاستعادة، وخطة واضحة للطوارئ، كلها تضمن لك أن تعود إلى عملك بسرعة مهما حدث. والقاعدة التي تلخّص كل شيء: النسخة التي لم تجرّب استعادتها ليست نسخة احتياطية موثوقة.
+            </p>
+            <div class="media-box">
+                <img src="c7img6.jpg" alt="خطة الطوارئ والأخطاء الشائعة وخلاصة النسخ الاحتياطي">
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0; display: flex; justify-content: space-between; gap: 15px;">
+            <a href="chapter6.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto; background: #334155; color: #f8fafc;" data-i18n="prevChapterBtn">⬅️ العودة للفصل السادس</a>
+            <a href="chapter8.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto;" data-i18n="nextChapterBtn">الانتقال للفصل الثامن: أمن الأجهزة ➡️</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footerText">جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني</p>
+    </footer>
+
+    <script>
+        let currentLang = localStorage.getItem('cyberLang') || 'ar';
+
+        const ch7Translations = {
+            ar: {
+                backHome: "🏠 العودة للرئيسية",
+                mainTitle: "نظام التوعية والتدريب في الأمن السيبراني",
+                ch7SubTitle: "الفصل السابع: النسخ الاحتياطي واستعادة البيانات - حماية المعلومات واختبار الجاهزية للطوارئ",
+                ch7Title1: "ما هو النسخ الاحتياطي ولماذا نحتاجه؟",
+                ch7Text1: "النسخ الاحتياطي (Backup) هو إنشاء نسخة إضافية من بياناتك وحفظها في مكان منفصل، لتعود إليها عند فقدان الأصل. وهو خط الدفاع الأخير: إذا فشلت كل وسائل الحماية الأخرى، تبقى النسخة الاحتياطية هي ما ينقذك.",
+                ch7SubWhy: "لماذا نحتاج إليه؟",
+                ch7_why1: "هجمات الفدية التي تشفّر الملفات وتطلب مالاً لإعادتها.",
+                ch7_why2: "تعطّل القرص الصلب أو الجهاز فجأة.",
+                ch7_why3: "الحذف بالخطأ أو الكتابة فوق ملف مهم.",
+                ch7_why4: "السرقة أو فقدان الجهاز.",
+                ch7_why5: "الحرائق والفيضانات وانقطاع الكهرباء المفاجئ.",
+                ch7_why6: "الإصابة بالفيروسات التي تتلف الملفات أو النظام.",
+                ch7Title2: "أولاً: ما الذي نحتفظ بنسخة منه؟",
+                ch7Text2: "لا تنسخ كل شيء عشوائياً. ابدأ بتحديد ما يستحق الحماية:",
+                ch7_what1: "الوثائق والملفات الشخصية والرسمية.",
+                ch7_what2: "الصور والفيديوهات التي لا يمكن تعويضها.",
+                ch7_what3: "المشاريع والأبحاث وأعمال الدراسة أو العمل.",
+                ch7_what4: "قواعد البيانات وملفات المواقع إن كان لديك موقع.",
+                ch7_what5: "إعدادات البرامج والمفاتيح ورموز الاسترداد المهمة.",
+                ch7_what6: "جهات الاتصال والرسائل والبريد المهم.",
+                ch7WhatRule: "والقاعدة: اسأل نفسك \"ماذا لو اختفى هذا الملف غداً؟\". إن كانت الإجابة مؤلمة، فيجب أن تكون له نسخة احتياطية.",
+                ch7Title3: "ثانياً: قاعدة 3-2-1 الذهبية للنسخ الاحتياطي",
+                ch7_r1: "3 نسخ من بياناتك (الأصل ونسختان احتياطيتان).",
+                ch7_r2: "على 2 نوعين مختلفين من وسائط التخزين (مثل القرص الداخلي وقرص خارجي).",
+                ch7_r3: "مع نسخة 1 واحدة على الأقل في مكان بعيد خارج الجهاز (تخزين سحابي أو قرص في مكان آخر).",
+                ch7Sub32110: "ويمكن تطويرها إلى 3-2-1-1-0:",
+                ch7_r4: "نسخة واحدة غير متصلة بالشبكة أو غير قابلة للتعديل (Offline أو Immutable)، تحميك من الفدية.",
+                ch7_r5: "صفر أخطاء عند اختبار الاستعادة.",
+                ch7Title4: "ثالثاً ورابعاً: أنواع النسخ الاحتياطي وأين نخزنه؟",
+                ch7SubTypes: "ثالثاً: أنواع النسخ الاحتياطي",
+                ch7_t1: "النسخ الكامل (Full): نسخة من كل البيانات المختارة. أسهل في الاستعادة لكنه يستهلك مساحة ووقتاً أكبر.",
+                ch7_t2: "النسخ التزايدي (Incremental): ينسخ فقط ما تغيّر منذ آخر نسخة من أي نوع. سريع ويوفر المساحة، لكن الاستعادة تحتاج إلى سلسلة النسخ كلها.",
+                ch7_t3: "النسخ التفاضلي (Differential): ينسخ ما تغيّر منذ آخر نسخة كاملة. أسرع في الاستعادة من التزايدي، لكنه يكبر مع الوقت.",
+                ch7Strategy: "الاستراتيجية الشائعة: نسخة كاملة أسبوعياً، مع نسخ تزايدية أو تفاضلية يومياً.",
+                ch7SubWhere: "رابعاً: أين نخزّن النسخ؟",
+                ch7_w1: "قرص خارجي (HDD/SSD): رخيص وسريع، لكنه معرّض للضياع والتلف ويجب فصله بعد النسخ.",
+                ch7_w2: "وحدة تخزين متصلة بالشبكة (NAS): مناسبة للبيوت والمكاتب الصغيرة وتتيح النسخ التلقائي.",
+                ch7_w3: "التخزين السحابي: يحميك من الحرائق والسرقة، وتصل إليه من أي مكان. اختر مزوّداً موثوقاً وفعّل حماية الحساب بخطوتين وشفّر الملفات الحساسة قبل رفعها.",
+                ch7_w4: "وسائط للأرشفة الطويلة: مثل الأقراص البصرية الجيدة أو الأشرطة، للبيانات التي لا تتغير.",
+                ch7WhereTip: "نصيحة: لا تعتمد على وسيلة واحدة. القرص الخارجي وحده قد يتعطل، والسحابة وحدها قد تتأثر بتعطل الحساب أو الاشتراك.",
+                ch7Title5: "خامساً وسادساً: خطوات إعداد النسخ الاحتياطي واختبار الاستعادة",
+                ch7SubSteps: "خامساً: خطوات إعداد نسخ احتياطية ناجحة",
+                ch7_st1: "حدّد البيانات المهمة وأولوياتها.",
+                ch7_st2: "اختر الوسائط والأماكن المناسبة بحسب قاعدة 3-2-1.",
+                ch7_st3: "حدّد وتيرة النسخ: يومي للبيانات التي تتغير باستمرار، وأسبوعي أو شهري لما يتغير قليلاً.",
+                ch7_st4: "أتمت العملية باستخدام أدوات النسخ المدمجة في النظام أو برامج موثوقة، لأن الاعتماد على التذكّر اليدوي يؤدي إلى النسيان.",
+                ch7_st5: "شفّر النسخ الاحتياطية، واحفظ كلمة سر التشفير في مكان آمن. فضياعها يعني ضياع النسخ.",
+                ch7_st6: "افصل النسخة الخارجية عن الجهاز بعد انتهاء النسخ، حتى لا تصل إليها الفدية أو الفيروسات.",
+                ch7_st7: "أبقِ إصدارات متعددة من النسخ (ليوم أمس، وأسبوع مضى، وشهر مضى)، فقد تكتشف الإصابة متأخراً ويكون آخر إصدار قد تضرر.",
+                ch7_st8: "وثّق خطتك: ماذا تنسخ، ومتى، وأين، وكيف تستعيده.",
+                ch7_st9: "راقب نجاح العمليات وراجع تقارير النسخ.",
+                ch7SubTest: "سادساً: اختبار الاستعادة",
+                ch7TextTestIntro: "النسخة الاحتياطية التي لم تُجرَّب لا يمكن الوثوق بها. فكثيراً ما يكتشف الناس وقت الأزمة أن النسخة تالفة أو ناقصة أو لا يمكن فتحها.",
+                ch7TextTestHow: "كيف تختبر الاستعادة؟",
+                ch7_ts1: "اختر ملفات عشوائية من النسخة الاحتياطية واستعدها إلى مكان مؤقت.",
+                ch7_ts2: "افتحها وتأكد من سلامتها وأنها كاملة.",
+                ch7_ts3: "جرّب بين فترة وأخرى استعادة مجلد كامل أو جهاز كامل على جهاز تجريبي.",
+                ch7_ts4: "قِس الوقت الذي تستغرقه الاستعادة. فإذا احتاجت يومين وأنت تحتاج البيانات في ساعتين، يجب تغيير الخطة.",
+                ch7_ts5: "دوّن أي مشكلة وصحّحها فوراً.",
+                ch7_ts6: "كرّر الاختبار بصورة دورية (مثلاً كل ثلاثة أشهر).",
+                ch7Title6: "سابعاً: خطة الاستعادة في الطوارئ وتجنب الأخطاء الشائعة",
+                ch7SubPlan: "خطة الاستعادة في الحالات الطارئة",
+                ch7TextPlanIntro: "الاستعداد المسبق يحوّل الكارثة إلى إزعاج مؤقت. حدّد قبل وقوع المشكلة:",
+                ch7_rpo: "RPO (نقطة الاستعادة المقبولة): أقصى مقدار من البيانات يمكنك تحمّل فقدانه. فإن كنت تنسخ يومياً، فقد تخسر حتى 24 ساعة من العمل.",
+                ch7_rto: "RTO (زمن الاستعادة المقبول): أقصى مدة يمكنك تحمّل توقف الخدمة أو الجهاز خلالها.",
+                ch7TextEmerSteps: "خطوات التصرف عند الطوارئ:",
+                ch7_em1: "حدّد ما حدث: عطل أم حذف خاطئ أم إصابة بفيروس أم فدية؟",
+                ch7_em2: "اعزل الجهاز المتأثر عن الشبكة والإنترنت وعن وسائط النسخ الاحتياطي فوراً.",
+                ch7_em3: "لا تحذف ولا تعدّل شيئاً قبل أن تفهم ما حدث.",
+                ch7_em4: "تأكد من نظافة الجهاز أو أعد تثبيت النظام قبل الاستعادة، وإلا عادت الإصابة مع الملفات المستعادة.",
+                ch7_em5: "اختر أحدث نسخة سليمة، وتحقق أنها سابقة لوقت الإصابة.",
+                ch7_em6: "استعد الأنظمة والبيانات الأهم أولاً، ثم بقية الملفات.",
+                ch7_em7: "تحقق من سلامة البيانات المستعادة وعمل التطبيقات.",
+                ch7_em8: "غيّر كلمات المرور، وابحث عن سبب المشكلة وعالجه كي لا تتكرر.",
+                ch7_em9: "وثّق الحادثة ودروسها وحدّث خطتك.",
+                ch7SubMistakes: "أخطاء شائعة يجب تجنّبها",
+                ch7_ms1: "ترك القرص الخارجي موصولاً بالجهاز طوال الوقت.",
+                ch7_ms2: "الاكتفاء بنسخة واحدة في المكان نفسه.",
+                ch7_ms3: "عدم اختبار الاستعادة أبداً.",
+                ch7_ms4: "نسيان كلمة سر التشفير.",
+                ch7_ms5: "النسخ يدوياً بلا جدول فتُنسى لأسابيع.",
+                ch7_ms6: "ظن أن المزامنة السحابية (مثل مجلد مزامَن تلقائياً) هي نسخ احتياطي. فالمزامنة تنقل الحذف والتشفير الضار إلى السحابة أيضاً، أما النسخ الاحتياطي الحقيقي فيحتفظ بإصدارات قديمة.",
+                ch7_ms7: "الاحتفاظ بالنسخ مدة قصيرة جداً.",
+                ch7SubTips: "نصائح سريعة للأفراد",
+                ch7_tp1: "خصّص قرصاً خارجياً للنسخ فقط ولا تستخدمه في غير ذلك.",
+                ch7_tp2: "فعّل النسخ التلقائي المدمج في هاتفك وجهازك.",
+                ch7_tp3: "ضع تذكيراً شهرياً لاختبار استعادة بعض الملفات.",
+                ch7_tp4: "احفظ نسخة من أهم وثائقك وصورك في السحابة وأخرى في قرص خارجي.",
+                ch7Summary: "خلاصة: النسخ الاحتياطي ليس رفاهية بل تأمين على بياناتك. نسخ منتظم وفق قاعدة 3-2-1، ونسخة معزولة عن الشبكة، وتشفير، واختبار دوري للاستعادة، وخطة واضحة للطوارئ، كلها تضمن لك أن تعود إلى عملك بسرعة مهما حدث. والقاعدة التي تلخّص كل شيء: النسخة التي لم تجرّب استعادتها ليست نسخة احتياطية موثوقة.",
+                prevChapterBtn: "⬅️ العودة للفصل السادس",
+                nextChapterBtn: "الانتقال للفصل الثامن: أمن الأجهزة ➡️",
+                footerText: "جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني"
+            },
+            en: {
+                backHome: "🏠 Back to Home",
+                mainTitle: "Cybersecurity Awareness and Training System",
+                ch7SubTitle: "Chapter 7: Backup & Data Recovery - Protecting information and testing emergency readiness",
+                ch7Title1: "What is Backup and Why Do We Need It?",
+                ch7Text1: "A backup is creating an extra copy of your data and storing it in a separate location so you can recover it if the original is lost. It is the last line of defense when all other protections fail.",
+                ch7SubWhy: "Why Do We Need It?",
+                ch7_why1: "Ransomware attacks that encrypt files and demand money to unlock them.",
+                ch7_why2: "Sudden hard drive or device failure.",
+                ch7_why3: "Accidental deletion or overwriting an important file.",
+                ch7_why4: "Device theft or loss.",
+                ch7_why5: "Fires, floods, and sudden power outages.",
+                ch7_why6: "Virus infections that corrupt files or the system.",
+                ch7Title2: "First: What Should We Back Up?",
+                ch7Text2: "Do not back up everything randomly. Start by identifying what deserves protection:",
+                ch7_what1: "Personal and official documents and files.",
+                ch7_what2: "Irreplaceable photos and videos.",
+                ch7_what3: "Projects, research, and study or work files.",
+                ch7_what4: "Databases and website files if you have a website.",
+                ch7_what5: "Software settings, keys, and important recovery codes.",
+                ch7_what6: "Contacts, messages, and important emails.",
+                ch7WhatRule: "Rule of thumb: Ask yourself 'What if this file disappears tomorrow?' If the answer is painful, it needs a backup.",
+                ch7Title3: "Second: The Golden 3-2-1 Backup Rule",
+                ch7_r1: "3 copies of your data (the original and two backup copies).",
+                ch7_r2: "On 2 different types of storage media (such as an internal drive and an external drive).",
+                ch7_r3: "With at least 1 copy stored off-site away from the device (cloud storage or a drive elsewhere).",
+                ch7Sub32110: "It can be expanded to 3-2-1-1-0:",
+                ch7_r4: "1 copy offline or immutable to protect against ransomware.",
+                ch7_r5: "0 errors when testing recovery.",
+                ch7Title4: "Third & Fourth: Backup Types and Where to Store Them",
+                ch7SubTypes: "Third: Types of Backups",
+                ch7_t1: "Full Backup: A copy of all selected data. Easiest to restore, but uses more space and time.",
+                ch7_t2: "Incremental Backup: Copies only what changed since the last backup of any type. Fast and saves space, but restoration requires the full backup chain.",
+                ch7_t3: "Differential Backup: Copies what changed since the last full backup. Faster to restore than incremental, but grows over time.",
+                ch7Strategy: "Common strategy: A full backup weekly, with incremental or differential backups daily.",
+                ch7SubWhere: "Fourth: Where Should We Store Backups?",
+                ch7_w1: "External Drive (HDD/SSD): Affordable and fast, but prone to loss or damage and should be disconnected after backing up.",
+                ch7_w2: "Network Attached Storage (NAS): Suitable for homes and small offices and enables automatic backups.",
+                ch7_w3: "Cloud Storage: Protects against fire and theft and is accessible anywhere. Choose a trusted provider, enable 2FA, and encrypt sensitive files before uploading.",
+                ch7_w4: "Long-Term Archival Media: Such as quality optical discs or tapes for static data.",
+                ch7WhereTip: "Tip: Do not rely on a single medium. An external drive alone can fail, and cloud storage alone can be affected by account or subscription issues.",
+                ch7Title5: "Fifth & Sixth: Backup Setup Steps and Recovery Testing",
+                ch7SubSteps: "Fifth: Steps to Set Up Successful Backups",
+                ch7_st1: "Identify important data and its priorities.",
+                ch7_st2: "Choose appropriate media and locations following the 3-2-1 rule.",
+                ch7_st3: "Set backup frequency: daily for frequently changing data, weekly or monthly for rarely changing data.",
+                ch7_st4: "Automate the process using built-in system tools or trusted software, as relying on manual memory leads to forgetfulness.",
+                ch7_st5: "Encrypt backups and store the encryption password safely—losing it means losing the backups.",
+                ch7_st6: "Disconnect the external drive after backup finishes so ransomware or viruses cannot reach it.",
+                ch7_st7: "Keep multiple backup versions (yesterday, a week ago, a month ago), as infection may be discovered late.",
+                ch7_st8: "Document your plan: what to back up, when, where, and how to restore it.",
+                ch7_st9: "Monitor job success and review backup reports.",
+                ch7SubTest: "Sixth: Testing Recovery",
+                ch7TextTestIntro: "An untested backup cannot be trusted. Many people discover during a crisis that their backup is corrupted, incomplete, or unreadable.",
+                ch7TextTestHow: "How do you test recovery?",
+                ch7_ts1: "Pick random files from the backup and restore them to a temporary location.",
+                ch7_ts2: "Open them to verify they are intact and complete.",
+                ch7_ts3: "Periodically test restoring a full folder or full device onto a test machine.",
+                ch7_ts4: "Measure how long recovery takes. If it takes two days and you need the data in two hours, change the plan.",
+                ch7_ts5: "Log any issue and fix it immediately.",
+                ch7_ts6: "Repeat testing periodically (for example, every three months).",
+                ch7Title6: "Seventh: Emergency Recovery Plan and Avoiding Common Mistakes",
+                ch7SubPlan: "Emergency Recovery Plan",
+                ch7TextPlanIntro: "Advance preparation turns a disaster into a temporary inconvenience. Define before an incident occurs:",
+                ch7_rpo: "RPO (Recovery Point Objective): Maximum amount of data loss you can tolerate. If backing up daily, you could lose up to 24 hours of work.",
+                ch7_rto: "RTO (Recovery Time Objective): Maximum tolerable downtime for a service or device.",
+                ch7TextEmerSteps: "Emergency response steps:",
+                ch7_em1: "Identify what happened: hardware failure, accidental deletion, virus, or ransomware?",
+                ch7_em2: "Immediately isolate the affected device from the network, internet, and backup media.",
+                ch7_em3: "Do not delete or modify anything before understanding what happened.",
+                ch7_em4: "Ensure the device is clean or reinstall the OS before restoring, otherwise reinfection may occur.",
+                ch7_em5: "Choose the latest clean backup and verify it predates the infection.",
+                ch7_em6: "Restore critical systems and data first, then remaining files.",
+                ch7_em7: "Verify restored data integrity and application functionality.",
+                ch7_em8: "Change passwords, find the root cause, and fix it to prevent recurrence.",
+                ch7_em9: "Document the incident and lessons learned, and update your plan.",
+                ch7SubMistakes: "Common Mistakes to Avoid",
+                ch7_ms1: "Leaving the external drive connected to the device at all times.",
+                ch7_ms2: "Relying on a single copy in the same location.",
+                ch7_ms3: "Never testing recovery.",
+                ch7_ms4: "Forgetting the encryption password.",
+                ch7_ms5: "Backing up manually without a schedule, forgetting for weeks.",
+                ch7_ms6: "Assuming cloud sync (like an auto-synced folder) is a backup. Sync propagates deletions and malicious encryption to the cloud, whereas real backups keep older versions.",
+                ch7_ms7: "Retaining backups for too short a period.",
+                ch7SubTips: "Quick Tips for Individuals",
+                ch7_tp1: "Dedicate an external drive strictly to backups and use it for nothing else.",
+                ch7_tp2: "Enable built-in automatic backups on your phone and device.",
+                ch7_tp3: "Set a monthly reminder to test restoring some files.",
+                ch7_tp4: "Keep a copy of your most important documents and photos in the cloud and another on an external drive.",
+                ch7Summary: "Summary: Backup is not a luxury; it is insurance for your data. Regular backups under the 3-2-1 rule, an offline copy, encryption, periodic recovery testing, and a clear emergency plan ensure you get back to work quickly no matter what happens. The rule that sums it all up: A backup you haven't tested restoring is not a reliable backup.",
+                prevChapterBtn: "⬅️ Back to Chapter 6",
+                nextChapterBtn: "Proceed to Chapter 8: Device Security ➡️",
+                footerText: "All Rights Reserved © 2027 | Cybersecurity Awareness and Training System"
+            }
+        };
+
+        function toggleChapterLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            localStorage.setItem('cyberLang', currentLang);
+            const htmlRoot = document.getElementById('htmlRoot');
+            htmlRoot.setAttribute('lang', currentLang);
+            htmlRoot.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (ch7Translations[currentLang][key]) {
+                    el.innerText = ch7Translations[currentLang][key];
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (currentLang === 'en') {
+                toggleChapterLanguage();
+                currentLang = 'en';
+            }
+            if (localStorage.getItem('cyberThemeMode') === 'light') {
+                document.body.classList.add('light-mode');
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ch11PageTitle">نظام التوعية والتدريب في الأمن السيبراني - الفصل الحادي عشر</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slide-in-right {
+            animation: slideRight 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+        @keyframes slideRight {
+            0% { opacity: 0; transform: translateX(60px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+        .media-box { text-align: center; margin: 25px 0; }
+        .media-box img {
+            max-width: 100%; height: auto; border-radius: 12px;
+            border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .content-paragraph { color: #e2e8f0; font-size: 1.05rem; line-height: 1.8; margin-bottom: 15px; }
+        body.light-mode .content-paragraph { color: #0f172a !important; font-weight: 500; }
+
+        .sub-heading { color: #38bdf8; font-size: 1.25rem; margin: 20px 0 10px 0; }
+        body.light-mode .sub-heading { color: #2563eb !important; }
+
+        .custom-list { list-style: none; padding-right: 0; margin-bottom: 20px; }
+        .custom-list li { position: relative; padding-right: 25px; margin-bottom: 12px; color: #cbd5e1; line-height: 1.7; }
+        body.light-mode .custom-list li { color: #1e293b !important; font-weight: 500; }
+        .custom-list li::before { content: "🔹"; position: absolute; right: 0; top: 2px; }
+
+        body.light-mode .intro-card { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box h3, body.light-mode .feature-box p { color: #0f172a !important; }
+        body.light-mode .centered-title { color: #2563eb !important; }
+    </style>
+</head>
+<body>
+
+    <!-- أدوات التحكم العلوية -->
+    <div class="top-controls">
+        <a href="index.html" class="lang-switch-btn" style="text-decoration: none;" onclick="localStorage.setItem('cyberBackupEnabled', 'true');" data-i18n="backHome">🏠 العودة للرئيسية</a>
+        <button class="lang-switch-btn" onclick="toggleChapterLanguage()">🌐 EN / AR</button>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="header slide-in-right">
+        <h1 class="main-title" data-i18n="mainTitle">نظام التوعية والتدريب في الأمن السيبراني</h1>
+        <p class="subtitle" data-i18n="ch11SubTitle">الفصل الحادي عشر: الأمن السيبراني في بيئة العمل - الالتزام بالسياسات والتعليمات الأمنية المؤسسية بحرفية عالية</p>
+    </header>
+
+    <main class="main-content slide-in-right">
+
+        <!-- المقدمة + أولاً: ما هي السياسات الأمنية المؤسسية؟ -->
+        <section class="intro-card">
+            <p class="content-paragraph" data-i18n="ch11IntroText">
+                مهما بلغت قوة الأنظمة والأجهزة التقنية، يبقى العنصر البشري هو الحلقة الأهم في منظومة الأمن. فكثير من الاختراقات الكبيرة بدأت بموظف نقر على رابط، أو أعاد استخدام كلمة مرور، أو ترك جهازه مفتوحاً. ولذلك تضع المؤسسات سياسات وتعليمات أمنية، ويصبح الالتزام بها بدقة ومهنية جزءاً من مسؤولية كل موظف، لا قيداً عليه.
+            </p>
+            <div class="media-box">
+                <img src="c11img1.jpg" alt="الأمن السيبراني في بيئة العمل">
+            </div>
+
+            <h2 class="centered-title" data-i18n="ch11Title1">أولاً: ما هي السياسات الأمنية المؤسسية؟</h2>
+            <p class="content-paragraph" data-i18n="ch11Text1">
+                هي وثائق رسمية تحدد القواعد التي يجب أن يلتزم بها كل من يتعامل مع أنظمة المؤسسة ومعلوماتها، وتوضح ما هو مسموح وما هو ممنوع وما العمل في الحالات المختلفة.
+            </p>
+            <p class="content-paragraph" data-i18n="ch11SubListIntro">وتشمل عادةً:</p>
+            <ul class="custom-list">
+                <li data-i18n="ch11_p1">1. سياسة الاستخدام المقبول للأجهزة والإنترنت والبريد.</li>
+                <li data-i18n="ch11_p2">2. سياسة كلمات المرور والتحقق من الهوية.</li>
+                <li data-i18n="ch11_p3">3. سياسة تصنيف المعلومات والتعامل معها.</li>
+                <li data-i18n="ch11_p4">4. سياسة التحكم في الوصول والصلاحيات.</li>
+                <li data-i18n="ch11_p5">5. سياسة الأجهزة الشخصية (BYOD) والعمل عن بُعد.</li>
+                <li data-i18n="ch11_p6">6. سياسة النسخ الاحتياطي والاحتفاظ بالبيانات.</li>
+                <li data-i18n="ch11_p7">7. سياسة الإبلاغ عن الحوادث الأمنية.</li>
+                <li data-i18n="ch11_p8">8. سياسة استخدام الذكاء الاصطناعي وأدوات الطرف الثالث.</li>
+                <li data-i18n="ch11_p9">9. سياسة الأمن المادي للمكاتب والمعدات.</li>
+                <li data-i18n="ch11_p10">10. سياسة التعامل مع الموردين والعقود وحماية البيانات.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubWhy">لماذا يجب الالتزام بها؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_w1">تحمي بيانات المؤسسة وعملائها وموظفيها.</li>
+                <li data-i18n="ch11_w2">تمنع الأخطاء البسيطة التي تتحول إلى حوادث كبيرة.</li>
+                <li data-i18n="ch11_w3">تستجيب لمتطلبات القوانين واللوائح والمعايير المهنية.</li>
+                <li data-i18n="ch11_w4">تحمي الموظف نفسه من المساءلة والمخاطر.</li>
+                <li data-i18n="ch11_w5">تحافظ على سمعة المؤسسة وثقة الجمهور بها.</li>
+                <li data-i18n="ch11_w6">توحّد السلوك الأمني بين الجميع، فالمنظومة بقوة أضعف حلقة فيها.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c11img2.jpg" alt="أولاً: ما هي السياسات الأمنية المؤسسية؟">
+            </div>
+        </section>
+
+        <!-- ثانياً: مبادئ الالتزام المهني -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch11Title2">ثانياً: مبادئ الالتزام المهني</h2>
+            <ul class="custom-list">
+                <li data-i18n="ch11_pr1">1. الاطلاع والفهم: اقرأ السياسات عند التعيين وعند أي تحديث، واسأل عمّا لا تفهمه بدل أن تخمّن. والجهل بالتعليمات ليس عذراً.</li>
+                <li data-i18n="ch11_pr2">2. التطبيق دائماً: الالتزام الجيد لا يكون عند وجود مراقبة فقط، بل في كل الأوقات.</li>
+                <li data-i18n="ch11_pr3">3. عدم الاستثناء الذاتي: لا تتجاوز القواعد بدعوى الاستعجال أو الراحة أو "هذه المرة فقط". وإذا كان هناك استثناء مبرَّر، فيُطلب رسمياً ويُوافَق عليه من المسؤول.</li>
+                <li data-i18n="ch11_pr4">4. أقل صلاحية: لا تطلب ولا تستخدم من الصلاحيات أكثر مما تحتاج إليه عملك.</li>
+                <li data-i18n="ch11_pr5">5. الحاجة إلى المعرفة: لا تطّلع على معلومات أو تشاركها إلا إذا كانت ضرورية لأداء مهامك.</li>
+                <li data-i18n="ch11_pr6">6. المسؤولية الشخصية: كل ما يُنفَّذ من حسابك يُنسَب إليك، فلا تشارك حسابك مع أحد.</li>
+                <li data-i18n="ch11_pr7">7. الشفافية: أبلغ عن الأخطاء والحوادث فوراً دون خوف أو إخفاء.</li>
+                <li data-i18n="ch11_pr8">8. التعلّم المستمر: التهديدات تتغير، فشارك في التدريبات وحدّث معرفتك.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c11img3.jpg" alt="ثانياً: مبادئ الالتزام المهني">
+            </div>
+        </section>
+
+        <!-- ثالثاً: السلوكيات اليومية المطلوبة + بقية المحاور -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch11Title3">ثالثاً: السلوكيات اليومية المطلوبة</h2>
+
+            <h3 class="sub-heading" data-i18n="ch11SubPass">كلمات المرور والحسابات:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ps1">استخدم كلمة مرور قوية وفريدة، ولا تعيد استخدامها بين العمل والحياة الشخصية.</li>
+                <li data-i18n="ch11_ps2">لا تشاركها ولا تكتبها في ورقة ظاهرة أو ملف غير محمي، واستخدم مدير كلمات مرور معتمداً إن وفّرته المؤسسة.</li>
+                <li data-i18n="ch11_ps3">فعّل التحقق بخطوتين حيثما طُلب.</li>
+                <li data-i18n="ch11_ps4">لا تعطِ كلمة مرورك لأي أحد، حتى لو ادّعى أنه من الدعم الفني، فالدعم الحقيقي لا يطلبها.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubEmail">البريد الإلكتروني والتصيّد:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_em1">تحقق من المرسل والروابط والمرفقات قبل الفتح.</li>
+                <li data-i18n="ch11_em2">احذر من الرسائل التي تطلب بيانات أو أموالاً أو إجراءً عاجلاً.</li>
+                <li data-i18n="ch11_em3">أبلغ عن الرسائل المشبوهة عبر القناة الرسمية بدل حذفها وحسب.</li>
+                <li data-i18n="ch11_em4">تأكّد من أي طلب مالي أو تغيير حساب بنكي عبر وسيلة اتصال ثانية معروفة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubDev">الأجهزة والشبكات:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_dv1">استخدم أجهزة المؤسسة للأعمال المؤسسية، ولا تثبّت برامج غير معتمدة.</li>
+                <li data-i18n="ch11_dv2">لا توصل أقراصاً خارجية مجهولة أو أجهزة غير مصرّح بها بالشبكة.</li>
+                <li data-i18n="ch11_dv3">أقفل شاشتك عند مغادرة مكتبك، ولو للحظات.</li>
+                <li data-i18n="ch11_dv4">حدّث النظام والبرامج عند طلب ذلك ولا تعطّل الحماية.</li>
+                <li data-i18n="ch11_dv5">لا تتصل بشبكات عامة مفتوحة دون VPN المعتمد من المؤسسة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubData">البيانات والمعلومات:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_dt1">التزم بتصنيف المعلومات (عامة، داخلية، سرية...) وتعامل مع كل مستوى بما يناسبه.</li>
+                <li data-i18n="ch11_dt2">لا ترسل معلومات سرية إلى بريد شخصي أو تطبيقات مراسلة غير معتمدة أو خدمات تخزين غير رسمية.</li>
+                <li data-i18n="ch11_dt3">لا تنسخ بيانات المؤسسة إلى أجهزة أو وسائط شخصية دون إذن.</li>
+                <li data-i18n="ch11_dt4">تخلّص من الوثائق والوسائط بالطريقة المعتمدة (تمزيق الورق، والمسح الآمن للأقراص).</li>
+                <li data-i18n="ch11_dt5">راجع المستلم والمرفق قبل الضغط على إرسال.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubPhys">الأمن المادي:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ph1">ارتدِ بطاقة التعريف وتحقق من هوية الزوار.</li>
+                <li data-i18n="ch11_ph2">لا تسمح لأحد بالدخول خلفك دون تصريح (Tailgating).</li>
+                <li data-i18n="ch11_ph3">لا تترك وثائق حساسة على المكاتب أو الطابعات (مبدأ المكتب النظيف).</li>
+                <li data-i18n="ch11_ph4">أبلغ عن الأشخاص أو الأجهزة المشبوهة في المكان.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubRemote">العمل عن بُعد:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_rm1">اعمل من مكان لا يتيح لغيرك رؤية شاشتك أو سماع مكالماتك الحساسة.</li>
+                <li data-i18n="ch11_rm2">استخدم قنوات الاتصال والتخزين المعتمدة فقط.</li>
+                <li data-i18n="ch11_rm3">أمّن شبكة منزلك: تشفير قوي وكلمة مرور قوية ونظام محدَّث.</li>
+                <li data-i18n="ch11_rm4">لا تترك جهاز العمل متاحاً لأفراد الأسرة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubSocial">وسائل التواصل الاجتماعي:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_sm1">لا تنشر معلومات عن عملك أو مشاريعه أو زملائه أو منشآته أو أنظمته.</li>
+                <li data-i18n="ch11_sm2">احذر من أن تكشف صور مكان العمل (شاشات أو بطاقات أو لوحات) معلومات حساسة.</li>
+                <li data-i18n="ch11_sm3">انتبه لمحاولات التواصل من أشخاص ينتحلون صفات مهنية لاستخراج معلومات منك.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubAi">الذكاء الاصطناعي والأدوات الخارجية:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ai1">لا تدخل بيانات المؤسسة أو العملاء في أدوات غير معتمدة.</li>
+                <li data-i18n="ch11_ai2">التزم بقائمة الأدوات المسموح بها وبتعليمات الاستخدام.</li>
+            </ul>
+
+            <h2 class="centered-title" data-i18n="ch11Title4">رابعاً: الهندسة الاجتماعية داخل بيئة العمل</h2>
+            <p class="content-paragraph" data-i18n="ch11Text4">
+                يستهدف المحتالون الموظفين مباشرة بانتحال شخصيات مألوفة: مدير، أو زميل، أو دعم فني، أو مورّد، أو جهة رسمية.
+            </p>
+            <h3 class="sub-heading" data-i18n="ch11SubSigns">علامات تستدعي الحذر:</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_sg1">طلب عاجل يمنع التفكير أو التحقق</li>
+                <li data-i18n="ch11_sg2">طلب تجاوز الإجراءات المعتادة "لمرة واحدة"</li>
+                <li data-i18n="ch11_sg3">طلب معلومات أو وصول لا يرتبط بدور الشخص</li>
+                <li data-i18n="ch11_sg4">ضغط أو ترهيب أو وعود مغرية</li>
+                <li data-i18n="ch11_sg5">رسالة من "مدير" عبر حساب شخصي أو بريد غريب</li>
+            </ul>
+            <h3 class="sub-heading" data-i18n="ch11SubAct">كيف تتصرف؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ac1">1. توقف ولا تستجب فوراً.</li>
+                <li data-i18n="ch11_ac2">2. تحقق من الهوية عبر قناة رسمية مختلفة.</li>
+                <li data-i18n="ch11_ac3">3. التزم بالإجراءات الموثّقة حتى لو كان الطالب شخصية مهمة.</li>
+                <li data-i18n="ch11_ac4">4. أبلغ فريق الأمن عن المحاولة.</li>
+            </ul>
+
+            <h2 class="centered-title" data-i18n="ch11Title5">خامساً: الموظف والتهديدات الداخلية</h2>
+            <p class="content-paragraph" data-i18n="ch11Text5">
+                ليس كل خطر قادماً من الخارج. فقد يحدث الضرر من داخل المؤسسة بسبب إهمال أو خطأ أو سوء نية.
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch11_in1">لا تستغل صلاحياتك لغير غرض عملك.</li>
+                <li data-i18n="ch11_in2">لا تحاول تجاوز الضوابط التقنية أو تعطيلها.</li>
+                <li data-i18n="ch11_in3">أبلغ عن السلوك المريب أو المخالفات عبر القنوات الرسمية.</li>
+                <li data-i18n="ch11_in4">عند انتهاء عملك أو انتقالك، سلّم الأجهزة والحسابات والصلاحيات وفق الإجراءات، ولا تحتفظ ببيانات المؤسسة.</li>
+                <li data-i18n="ch11_in5">تذكّر أن واجب السرّية يستمر حتى بعد ترك العمل.</li>
+            </ul>
+
+            <h2 class="centered-title" data-i18n="ch11Title6">سادساً: دور القيادة والإدارة</h2>
+            <p class="content-paragraph" data-i18n="ch11Text6">
+                الالتزام ليس مسؤولية الموظف وحده، فالمدراء يضعون النموذج:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ld1">التزام القيادة نفسها بالسياسات دون استثناء.</li>
+                <li data-i18n="ch11_ld2">توفير تدريب دوري واضح وعملي وليس شكلياً.</li>
+                <li data-i18n="ch11_ld3">جعل الإبلاغ سهلاً وآمناً وبلا خوف من العقاب على الأخطاء الصادقة.</li>
+                <li data-i18n="ch11_ld4">مراجعة السياسات وتحديثها بما يناسب المخاطر الجديدة.</li>
+                <li data-i18n="ch11_ld5">ربط الالتزام الأمني بالتقييم المهني وتحفيز السلوك الجيد.</li>
+                <li data-i18n="ch11_ld6">توفير أدوات معتمدة وسهلة الاستخدام، فالسياسات المعقدة تدفع الموظفين إلى الالتفاف عليها.</li>
+            </ul>
+
+            <h2 class="centered-title" data-i18n="ch11Title7">سابعاً: عند وقوع مخالفة أو حادث</h2>
+            <ul class="custom-list">
+                <li data-i18n="ch11_vi1">1. أوقف ما تفعله واحتفظ بالأدلة.</li>
+                <li data-i18n="ch11_vi2">2. أبلغ فوراً عبر القناة المحددة في السياسة.</li>
+                <li data-i18n="ch11_vi3">3. أعطِ المعلومات الدقيقة بصدق، ولا تُخفِ أو تتجمّل.</li>
+                <li data-i18n="ch11_vi4">4. نفّذ تعليمات فريق الأمن حرفياً، ولا تتصرف بمفردك.</li>
+                <li data-i18n="ch11_vi5">5. تعاون في التحقيق واستكمال التوثيق.</li>
+                <li data-i18n="ch11_vi6">6. تعلّم من الواقعة وطبّق الدروس.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch11SubMistakes">أخطاء شائعة ضد السياسات الأمنية</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch11_ms1">مشاركة كلمات المرور بين الزملاء لتسهيل العمل</li>
+                <li data-i18n="ch11_ms2">إرسال ملفات العمل إلى البريد الشخصي لإكمالها في المنزل</li>
+                <li data-i18n="ch11_ms3">تثبيت برامج غير معتمدة لتسريع المهام</li>
+                <li data-i18n="ch11_ms4">ترك الجهاز مفتوحاً في مكان عام</li>
+                <li data-i18n="ch11_ms5">تجاهل التحديثات والتنبيهات الأمنية</li>
+                <li data-i18n="ch11_ms6">الضغط على الروابط دون تحقق</li>
+                <li data-i18n="ch11_ms7">ترك الوثائق الحساسة دون حماية</li>
+                <li data-i18n="ch11_ms8">عدم الإبلاغ عن الخطأ خوفاً من اللوم</li>
+                <li data-i18n="ch11_ms9">اعتبار الأمن مسؤولية قسم تقنية المعلومات وحده</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-right: 4px solid #38bdf8; border-radius: 6px; margin-top: 20px;" data-i18n="ch11Summary">
+                <strong>خلاصة:</strong> الالتزام بالسياسات الأمنية ليس إجراءً بيروقراطياً، بل هو سلوك مهني يحمي المؤسسة والعملاء وزملاء العمل ونفسك. والموظف الواعي والملتزم يمثّل أقوى خط دفاع، لأن الأنظمة تمنع كثيراً من الهجمات، لكن الإنسان هو من يغلق الباب أو يفتحه فاجعل الاتزام عادة يومية
+            </p>
+
+            <div class="media-box">
+                <img src="c11img4.jpg" alt="ثالثاً: السلوكيات اليومية المطلوبة">
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0; display: flex; justify-content: space-between; gap: 15px;">
+            <a href="chapter10.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto; background: #334155; color: #f8fafc;" data-i18n="prevChapterBtn">⬅️ العودة للفصل العاشر</a>
+            <a href="final_exam.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto;" data-i18n="nextChapterBtn">الانتقال للاختبار النهائي وتقييم الوعي ➡️</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footerText">جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني</p>
+    </footer>
+
+    <script>
+        let currentLang = localStorage.getItem('cyberLang') || 'ar';
+
+        const ch11Translations = {
+            ar: {
+                backHome: "🏠 العودة للرئيسية",
+                mainTitle: "نظام التوعية والتدريب في الأمن السيبراني",
+                ch11SubTitle: "الفصل الحادي عشر: الأمن السيبراني في بيئة العمل - الالتزام بالسياسات والتعليمات الأمنية المؤسسية بحرفية عالية",
+                ch11IntroText: "مهما بلغت قوة الأنظمة والأجهزة التقنية، يبقى العنصر البشري هو الحلقة الأهم في منظومة الأمن. فكثير من الاختراقات الكبيرة بدأت بموظف نقر على رابط، أو أعاد استخدام كلمة مرور، أو ترك جهازه مفتوحاً. ولذلك تضع المؤسسات سياسات وتعليمات أمنية، ويصبح الالتزام بها بدقة ومهنية جزءاً من مسؤولية كل موظف، لا قيداً عليه.",
+                ch11Title1: "أولاً: ما هي السياسات الأمنية المؤسسية؟",
+                ch11Text1: "هي وثائق رسمية تحدد القواعد التي يجب أن يلتزم بها كل من يتعامل مع أنظمة المؤسسة ومعلوماتها، وتوضح ما هو مسموح وما هو ممنوع وما العمل في الحالات المختلفة.",
+                ch11SubListIntro: "وتشمل عادةً:",
+                ch11_p1: "1. سياسة الاستخدام المقبول للأجهزة والإنترنت والبريد.",
+                ch11_p2: "2. سياسة كلمات المرور والتحقق من الهوية.",
+                ch11_p3: "3. سياسة تصنيف المعلومات والتعامل معها.",
+                ch11_p4: "4. سياسة التحكم في الوصول والصلاحيات.",
+                ch11_p5: "5. سياسة الأجهزة الشخصية (BYOD) والعمل عن بُعد.",
+                ch11_p6: "6. سياسة النسخ الاحتياطي والاحتفاظ بالبيانات.",
+                ch11_p7: "7. سياسة الإبلاغ عن الحوادث الأمنية.",
+                ch11_p8: "8. سياسة استخدام الذكاء الاصطناعي وأدوات الطرف الثالث.",
+                ch11_p9: "9. سياسة الأمن المادي للمكاتب والمعدات.",
+                ch11_p10: "10. سياسة التعامل مع الموردين والعقود وحماية البيانات.",
+                ch11SubWhy: "لماذا يجب الالتزام بها؟",
+                ch11_w1: "تحمي بيانات المؤسسة وعملائها وموظفيها.",
+                ch11_w2: "تمنع الأخطاء البسيطة التي تتحول إلى حوادث كبيرة.",
+                ch11_w3: "تستجيب لمتطلبات القوانين واللوائح والمعايير المهنية.",
+                ch11_w4: "تحمي الموظف نفسه من المساءلة والمخاطر.",
+                ch11_w5: "تحافظ على سمعة المؤسسة وثقة الجمهور بها.",
+                ch11_w6: "توحّد السلوك الأمني بين الجميع، فالمنظومة بقوة أضعف حلقة فيها.",
+                ch11Title2: "ثانياً: مبادئ الالتزام المهني",
+                ch11_pr1: "1. الاطلاع والفهم: اقرأ السياسات عند التعيين وعند أي تحديث، واسأل عمّا لا تفهمه بدل أن تخمّن. والجهل بالتعليمات ليس عذراً.",
+                ch11_pr2: "2. التطبيق دائماً: الالتزام الجيد لا يكون عند وجود مراقبة فقط، بل في كل الأوقات.",
+                ch11_pr3: "3. عدم الاستثناء الذاتي: لا تتجاوز القواعد بدعوى الاستعجال أو الراحة أو \"هذه المرة فقط\". وإذا كان هناك استثناء مبرَّر، فيُطلب رسمياً ويُوافَق عليه من المسؤول.",
+                ch11_pr4: "4. أقل صلاحية: لا تطلب ولا تستخدم من الصلاحيات أكثر مما تحتاج إليه عملك.",
+                ch11_pr5: "5. الحاجة إلى المعرفة: لا تطّلع على معلومات أو تشاركها إلا إذا كانت ضرورية لأداء مهامك.",
+                ch11_pr6: "6. المسؤولية الشخصية: كل ما يُنفَّذ من حسابك يُنسَب إليك، فلا تشارك حسابك مع أحد.",
+                ch11_pr7: "7. الشفافية: أبلغ عن الأخطاء والحوادث فوراً دون خوف أو إخفاء.",
+                ch11_pr8: "8. التعلّم المستمر: التهديدات تتغير، فشارك في التدريبات وحدّث معرفتك.",
+                ch11Title3: "ثالثاً: السلوكيات اليومية المطلوبة",
+                ch11SubPass: "كلمات المرور والحسابات:",
+                ch11_ps1: "استخدم كلمة مرور قوية وفريدة، ولا تعيد استخدامها بين العمل والحياة الشخصية.",
+                ch11_ps2: "لا تشاركها ولا تكتبها في ورقة ظاهرة أو ملف غير محمي، واستخدم مدير كلمات مرور معتمداً إن وفّرته المؤسسة.",
+                ch11_ps3: "فعّل التحقق بخطوتين حيثما طُلب.",
+                ch11_ps4: "لا تعطِ كلمة مرورك لأي أحد، حتى لو ادّعى أنه من الدعم الفني، فالدعم الحقيقي لا يطلبها.",
+                ch11SubEmail: "البريد الإلكتروني والتصيّد:",
+                ch11_em1: "تحقق من المرسل والروابط والمرفقات قبل الفتح.",
+                ch11_em2: "احذر من الرسائل التي تطلب بيانات أو أموالاً أو إجراءً عاجلاً.",
+                ch11_em3: "أبلغ عن الرسائل المشبوهة عبر القناة الرسمية بدل حذفها وحسب.",
+                ch11_em4: "تأكّد من أي طلب مالي أو تغيير حساب بنكي عبر وسيلة اتصال ثانية معروفة.",
+                ch11SubDev: "الأجهزة والشبكات:",
+                ch11_dv1: "استخدم أجهزة المؤسسة للأعمال المؤسسية، ولا تثبّت برامج غير معتمدة.",
+                ch11_dv2: "لا توصل أقراصاً خارجية مجهولة أو أجهزة غير مصرّح بها بالشبكة.",
+                ch11_dv3: "أقفل شاشتك عند مغادرة مكتبك، ولو للحظات.",
+                ch11_dv4: "حدّث النظام والبرامج عند طلب ذلك ولا تعطّل الحماية.",
+                ch11_dv5: "لا تتصل بشبكات عامة مفتوحة دون VPN المعتمد من المؤسسة.",
+                ch11SubData: "البيانات والمعلومات:",
+                ch11_dt1: "التزم بتصنيف المعلومات (عامة، داخلية، سرية...) وتعامل مع كل مستوى بما يناسبه.",
+                ch11_dt2: "لا ترسل معلومات سرية إلى بريد شخصي أو تطبيقات مراسلة غير معتمدة أو خدمات تخزين غير رسمية.",
+                ch11_dt3: "لا تنسخ بيانات المؤسسة إلى أجهزة أو وسائط شخصية دون إذن.",
+                ch11_dt4: "تخلّص من الوثائق والوسائط بالطريقة المعتمدة (تمزيق الورق، والمسح الآمن للأقراص).",
+                ch11_dt5: "راجع المستلم والمرفق قبل الضغط على إرسال.",
+                ch11SubPhys: "الأمن المادي:",
+                ch11_ph1: "ارتدِ بطاقة التعريف وتحقق من هوية الزوار.",
+                ch11_ph2: "لا تسمح لأحد بالدخول خلفك دون تصريح (Tailgating).",
+                ch11_ph3: "لا تترك وثائق حساسة على المكاتب أو الطابعات (مبدأ المكتب النظيف).",
+                ch11_ph4: "أبلغ عن الأشخاص أو الأجهزة المشبوهة في المكان.",
+                ch11SubRemote: "العمل عن بُعد:",
+                ch11_rm1: "اعمل من مكان لا يتيح لغيرك رؤية شاشتك أو سماع مكالماتك الحساسة.",
+                ch11_rm2: "استخدم قنوات الاتصال والتخزين المعتمدة فقط.",
+                ch11_rm3: "أمّن شبكة منزلك: تشفير قوي وكلمة مرور قوية ونظام محدَّث.",
+                ch11_rm4: "لا تترك جهاز العمل متاحاً لأفراد الأسرة.",
+                ch11SubSocial: "وسائل التواصل الاجتماعي:",
+                ch11_sm1: "لا تنشر معلومات عن عملك أو مشاريعه أو زملائه أو منشآته أو أنظمته.",
+                ch11_sm2: "احذر من أن تكشف صور مكان العمل (شاشات أو بطاقات أو لوحات) معلومات حساسة.",
+                ch11_sm3: "انتبه لمحاولات التواصل من أشخاص ينتحلون صفات مهنية لاستخراج معلومات منك.",
+                ch11SubAi: "الذكاء الاصطناعي والأدوات الخارجية:",
+                ch11_ai1: "لا تدخل بيانات المؤسسة أو العملاء في أدوات غير معتمدة.",
+                ch11_ai2: "التزم بقائمة الأدوات المسموح بها وبتعليمات الاستخدام.",
+                ch11Title4: "رابعاً: الهندسة الاجتماعية داخل بيئة العمل",
+                ch11Text4: "يستهدف المحتالون الموظفين مباشرة بانتحال شخصيات مألوفة: مدير، أو زميل، أو دعم فني، أو مورّد، أو جهة رسمية.",
+                ch11SubSigns: "علامات تستدعي الحذر:",
+                ch11_sg1: "طلب عاجل يمنع التفكير أو التحقق",
+                ch11_sg2: "طلب تجاوز الإجراءات المعتادة \"لمرة واحدة\"",
+                ch11_sg3: "طلب معلومات أو وصول لا يرتبط بدور الشخص",
+                ch11_sg4: "ضغط أو ترهيب أو وعود مغرية",
+                ch11_sg5: "رسالة من \"مدير\" عبر حساب شخصي أو بريد غريب",
+                ch11SubAct: "كيف تتصرف؟",
+                ch11_ac1: "1. توقف ولا تستجب فوراً.",
+                ch11_ac2: "2. تحقق من الهوية عبر قناة رسمية مختلفة.",
+                ch11_ac3: "3. التزم بالإجراءات الموثّقة حتى لو كان الطالب شخصية مهمة.",
+                ch11_ac4: "4. أبلغ فريق الأمن عن المحاولة.",
+                ch11Title5: "خامساً: الموظف والتهديدات الداخلية",
+                ch11Text5: "ليس كل خطر قادماً من الخارج. فقد يحدث الضرر من داخل المؤسسة بسبب إهمال أو خطأ أو سوء نية.",
+                ch11_in1: "لا تستغل صلاحياتك لغير غرض عملك.",
+                ch11_in2: "لا تحاول تجاوز الضوابط التقنية أو تعطيلها.",
+                ch11_in3: "أبلغ عن السلوك المريب أو المخالفات عبر القنوات الرسمية.",
+                ch11_in4: "عند انتهاء عملك أو انتقالك، سلّم الأجهزة والحسابات والصلاحيات وفق الإجراءات، ولا تحتفظ ببيانات المؤسسة.",
+                ch11_in5: "تذكّر أن واجب السرّية يستمر حتى بعد ترك العمل.",
+                ch11Title6: "سادساً: دور القيادة والإدارة",
+                ch11Text6: "الالتزام ليس مسؤولية الموظف وحده، فالمدراء يضعون النموذج:",
+                ch11_ld1: "التزام القيادة نفسها بالسياسات دون استثناء.",
+                ch11_ld2: "توفير تدريب دوري واضح وعملي وليس شكلياً.",
+                ch11_ld3: "جعل الإبلاغ سهلاً وآمناً وبلا خوف من العقاب على الأخطاء الصادقة.",
+                ch11_ld4: "مراجعة السياسات وتحديثها بما يناسب المخاطر الجديدة.",
+                ch11_ld5: "ربط الالتزام الأمني بالتقييم المهني وتحفيز السلوك الجيد.",
+                ch11_ld6: "توفير أدوات معتمدة وسهلة الاستخدام، فالسياسات المعقدة تدفع الموظفين إلى الالتفاف عليها.",
+                ch11Title7: "سابعاً: عند وقوع مخالفة أو حادث",
+                ch11_vi1: "1. أوقف ما تفعله واحتفظ بالأدلة.",
+                ch11_vi2: "2. أبلغ فوراً عبر القناة المحددة في السياسة.",
+                ch11_vi3: "3. أعطِ المعلومات الدقيقة بصدق، ولا تُخفِ أو تتجمّل.",
+                ch11_vi4: "4. نفّذ تعليمات فريق الأمن حرفياً، ولا تتصرف بمفردك.",
+                ch11_vi5: "5. تعاون في التحقيق واستكمال التوثيق.",
+                ch11_vi6: "6. تعلّم من الواقعة وطبّق الدروس.",
+                ch11SubMistakes: "أخطاء شائعة ضد السياسات الأمنية",
+                ch11_ms1: "مشاركة كلمات المرور بين الزملاء لتسهيل العمل",
+                ch11_ms2: "إرسال ملفات العمل إلى البريد الشخصي لإكمالها في المنزل",
+                ch11_ms3: "تثبيت برامج غير معتمدة لتسريع المهام",
+                ch11_ms4: "ترك الجهاز مفتوحاً في مكان عام",
+                ch11_ms5: "تجاهل التحديثات والتنبيهات الأمنية",
+                ch11_ms6: "الضغط على الروابط دون تحقق",
+                ch11_ms7: "ترك الوثائق الحساسة دون حماية",
+                ch11_ms8: "عدم الإبلاغ عن الخطأ خوفاً من اللوم",
+                ch11_ms9: "اعتبار الأمن مسؤولية قسم تقنية المعلومات وحده",
+                ch11Summary: "خلاصة: الالتزام بالسياسات الأمنية ليس إجراءً بيروقراطياً، بل هو سلوك مهني يحمي المؤسسة والعملاء وزملاء العمل ونفسك. والموظف الواعي والملتزم يمثّل أقوى خط دفاع، لأن الأنظمة تمنع كثيراً من الهجمات، لكن الإنسان هو من يغلق الباب أو يفتحه فاجعل الاتزام عادة يومية",
+                prevChapterBtn: "⬅️ العودة للفصل العاشر",
+                nextChapterBtn: "الانتقال للاختبار النهائي وتقييم الوعي ➡️",
+                footerText: "جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني"
+            },
+            en: {
+                backHome: "🏠 Back to Home",
+                mainTitle: "Cybersecurity Awareness and Training System",
+                ch11SubTitle: "Chapter 11: Workplace Cybersecurity - Committing to organizational security policies and instructions with high professionalism",
+                ch11IntroText: "No matter how strong technical systems and devices are, the human element remains the most critical link in the security system. Many major breaches started with an employee clicking a link, reusing a password, or leaving a device unlocked. Therefore, organizations establish security policies and instructions, and adhering to them accurately and professionally is part of every employee's responsibility, not a restriction on them.",
+                ch11Title1: "First: What Are Organizational Security Policies?",
+                ch11Text1: "They are official documents that define the rules everyone dealing with the organization's systems and information must follow, clarifying what is permitted, what is prohibited, and what to do in different situations.",
+                ch11SubListIntro: "They typically include:",
+                ch11_p1: "1. Acceptable Use Policy for devices, internet, and email.",
+                ch11_p2: "2. Password and identity verification policy.",
+                ch11_p3: "3. Information classification and handling policy.",
+                ch11_p4: "4. Access control and permissions policy.",
+                ch11_p5: "5. Personal devices (BYOD) and remote work policy.",
+                ch11_p6: "6. Backup and data retention policy.",
+                ch11_p7: "7. Security incident reporting policy.",
+                ch11_p8: "8. Artificial intelligence and third-party tools policy.",
+                ch11_p9: "9. Physical security policy for offices and equipment.",
+                ch11_p10: "10. Vendor management, contracts, and data protection policy.",
+                ch11SubWhy: "Why Must They Be Followed?",
+                ch11_w1: "Protects data of the organization, its clients, and its employees.",
+                ch11_w2: "Prevents minor mistakes from turning into major incidents.",
+                ch11_w3: "Meets legal, regulatory, and professional standards requirements.",
+                ch11_w4: "Protects the employee from accountability and risks.",
+                ch11_w5: "Preserves the organization's reputation and public trust.",
+                ch11_w6: "Unifies security behavior across everyone, as a system is only as strong as its weakest link.",
+                ch11Title2: "Second: Principles of Professional Commitment",
+                ch11_pr1: "1. Awareness and Understanding: Read policies upon hiring and whenever updated, and ask about anything unclear instead of guessing. Ignorance of rules is no excuse.",
+                ch11_pr2: "2. Constant Application: Good compliance is not only when monitored, but at all times.",
+                ch11_pr3: "3. No Self-Exceptions: Do not bypass rules due to urgency, convenience, or 'just this once.' If a justified exception is needed, request it officially and get manager approval.",
+                ch11_pr4: "4. Least Privilege: Do not request or use more permissions than your work requires.",
+                ch11_pr5: "5. Need to Know: Do not access or share information unless necessary to perform your duties.",
+                ch11_pr6: "6. Personal Responsibility: Everything executed from your account is attributed to you, so never share your account with anyone.",
+                ch11_pr7: "7. Transparency: Report mistakes and incidents immediately without fear or concealment.",
+                ch11_pr8: "8. Continuous Learning: Threats evolve, so participate in trainings and update your knowledge.",
+                ch11Title3: "Third: Required Daily Behaviors",
+                ch11SubPass: "Passwords and Accounts:",
+                ch11_ps1: "Use a strong, unique password and do not reuse it between work and personal life.",
+                ch11_ps2: "Do not share it or write it on a visible note or unprotected file; use an approved password manager if provided by the organization.",
+                ch11_ps3: "Enable Two-Factor Authentication (2FA) wherever required.",
+                ch11_ps4: "Do not give your password to anyone, even if they claim to be from IT support—real support never asks for it.",
+                ch11SubEmail: "Email and Phishing:",
+                ch11_em1: "Verify the sender, links, and attachments before opening.",
+                ch11_em2: "Beware of messages requesting data, money, or urgent action.",
+                ch11_em3: "Report suspicious messages through the official channel instead of merely deleting them.",
+                ch11_em4: "Verify any financial request or bank account change through a second known communication channel.",
+                ch11SubDev: "Devices and Networks:",
+                ch11_dv1: "Use organizational devices for organizational work and do not install unapproved software.",
+                ch11_dv2: "Do not connect unknown external drives or unauthorized devices to the network.",
+                ch11_dv3: "Lock your screen when leaving your desk, even for a moment.",
+                ch11_dv4: "Update the OS and software when prompted and do not disable security protections.",
+                ch11_dv5: "Do not connect to open public networks without the organization's approved VPN.",
+                ch11SubData: "Data and Information:",
+                ch11_dt1: "Adhere to information classification (public, internal, confidential...) and handle each level appropriately.",
+                ch11_dt2: "Do not send confidential information to personal email, unapproved messaging apps, or unofficial storage services.",
+                ch11_dt3: "Do not copy organizational data to personal devices or media without permission.",
+                ch11_dt4: "Dispose of documents and media using approved methods (paper shredding, secure disk wiping).",
+                ch11_dt5: "Review the recipient and attachment before clicking send.",
+                ch11SubPhys: "Physical Security:",
+                ch11_ph1: "Wear your ID badge and verify visitor identity.",
+                ch11_ph2: "Do not let anyone enter behind you without authorization (Tailgating).",
+                ch11_ph3: "Do not leave sensitive documents on desks or printers (Clean Desk principle).",
+                ch11_ph4: "Report suspicious people or devices on site.",
+                ch11SubRemote: "Remote Work:",
+                ch11_rm1: "Work from a place where others cannot see your screen or overhear sensitive calls.",
+                ch11_rm2: "Use approved communication and storage channels only.",
+                ch11_rm3: "Secure your home network: strong encryption, strong password, and updated system.",
+                ch11_rm4: "Do not leave your work device accessible to family members.",
+                ch11SubSocial: "Social Media:",
+                ch11_sm1: "Do not publish information about your work, projects, colleagues, facilities, or systems.",
+                ch11_sm2: "Beware that workplace photos (screens, badges, signs) can reveal sensitive information.",
+                ch11_sm3: "Watch out for contact attempts from people impersonating professionals to extract information from you.",
+                ch11SubAi: "Artificial Intelligence and External Tools:",
+                ch11_ai1: "Do not enter organizational or client data into unapproved tools.",
+                ch11_ai2: "Follow the list of permitted tools and usage guidelines.",
+                ch11Title4: "Fourth: Social Engineering in the Workplace",
+                ch11Text4: "Attackers target employees directly by impersonating familiar figures: a manager, colleague, IT support, vendor, or official entity.",
+                ch11SubSigns: "Warning Signs:",
+                ch11_sg1: "Urgent request preventing thinking or verification",
+                ch11_sg2: "Request to bypass normal procedures 'just once'",
+                ch11_sg3: "Request for information or access unrelated to the person's role",
+                ch11_sg4: "Pressure, intimidation, or tempting promises",
+                ch11_sg5: "Message from a 'manager' via a personal account or strange email",
+                ch11SubAct: "How to Act?",
+                ch11_ac1: "1. Stop and do not respond immediately.",
+                ch11_ac2: "2. Verify identity through a different official channel.",
+                ch11_ac3: "3. Follow documented procedures even if the requester is a senior figure.",
+                ch11_ac4: "4. Report the attempt to the security team.",
+                ch11Title5: "Fifth: Employees and Insider Threats",
+                ch11Text5: "Not every threat comes from outside. Harm can happen from inside the organization due to negligence, error, or malicious intent.",
+                ch11_in1: "Do not misuse your privileges for purposes outside your work.",
+                ch11_in2: "Do not attempt to bypass or disable technical controls.",
+                ch11_in3: "Report suspicious behavior or violations through official channels.",
+                ch11_in4: "When leaving or transferring, return devices, accounts, and permissions per procedures, and retain no organizational data.",
+                ch11_in5: "Remember that the duty of confidentiality continues even after leaving the job.",
+                ch11Title6: "Sixth: Role of Leadership and Management",
+                ch11Text6: "Compliance is not the employee's responsibility alone; managers set the example:",
+                ch11_ld1: "Leadership itself adhering to policies without exception.",
+                ch11_ld2: "Providing clear, practical periodic training rather than formalities.",
+                ch11_ld3: "Making reporting easy and safe without fear of punishment for honest mistakes.",
+                ch11_ld4: "Reviewing and updating policies to match new risks.",
+                ch11_ld5: "Linking security compliance to professional evaluation and encouraging good behavior.",
+                ch11_ld6: "Providing approved, easy-to-use tools, as overly complex policies push employees to work around them.",
+                ch11Title7: "Seventh: When a Violation or Incident Occurs",
+                ch11_vi1: "1. Stop what you are doing and preserve evidence.",
+                ch11_vi2: "2. Report immediately via the channel specified in the policy.",
+                ch11_vi3: "3. Provide accurate information honestly without hiding or embellishing.",
+                ch11_vi4: "4. Follow the security team's instructions to the letter and do not act alone.",
+                ch11_vi5: "5. Cooperate in the investigation and complete documentation.",
+                ch11_vi6: "6. Learn from the incident and apply the lessons.",
+                ch11SubMistakes: "Common Mistakes Against Security Policies",
+                ch11_ms1: "Sharing passwords among colleagues to speed up work",
+                ch11_ms2: "Sending work files to personal email to finish at home",
+                ch11_ms3: "Installing unapproved software to speed up tasks",
+                ch11_ms4: "Leaving a device unlocked in a public place",
+                ch11_ms5: "Ignoring security updates and alerts",
+                ch11_ms6: "Clicking links without verification",
+                ch11_ms7: "Leaving sensitive documents unprotected",
+                ch11_ms8: "Failing to report a mistake out of fear of blame",
+                ch11_ms9: "Viewing security as the IT department's responsibility alone",
+                ch11Summary: "Summary: Adhering to security policies is not a bureaucratic procedure; it is professional conduct that protects the organization, clients, colleagues, and yourself. An aware and committed employee represents the strongest line of defense, because systems block many attacks, but people are the ones who close or open the door—so make compliance a daily habit.",
+                prevChapterBtn: "⬅️ Back to Chapter 10",
+                nextChapterBtn: "Proceed to Final Exam & Awareness Assessment ➡️",
+                footerText: "All Rights Reserved © 2027 | Cybersecurity Awareness and Training System"
+            }
+        };
+
+        function toggleChapterLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            localStorage.setItem('cyberLang', currentLang);
+            const htmlRoot = document.getElementById('htmlRoot');
+            htmlRoot.setAttribute('lang', currentLang);
+            htmlRoot.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (ch11Translations[currentLang][key]) {
+                    el.innerText = ch11Translations[currentLang][key];
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (currentLang === 'en') {
+                toggleChapterLanguage();
+                currentLang = 'en';
+            }
+            if (localStorage.getItem('cyberThemeMode') === 'light') {
+                document.body.classList.add('light-mode');
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

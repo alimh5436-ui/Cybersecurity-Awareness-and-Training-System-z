@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ch9PageTitle">نظام التوعية والتدريب في الأمن السيبراني - الفصل التاسع</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .slide-in-right {
+            animation: slideRight 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+        @keyframes slideRight {
+            0% { opacity: 0; transform: translateX(60px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+        .media-box { text-align: center; margin: 25px 0; }
+        .media-box img {
+            max-width: 100%; height: auto; border-radius: 12px;
+            border: 1px solid #334155; box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        .content-paragraph { color: #e2e8f0; font-size: 1.05rem; line-height: 1.8; margin-bottom: 15px; }
+        body.light-mode .content-paragraph { color: #0f172a !important; font-weight: 500; }
+
+        .sub-heading { color: #38bdf8; font-size: 1.25rem; margin: 20px 0 10px 0; }
+        body.light-mode .sub-heading { color: #2563eb !important; }
+
+        .custom-list { list-style: none; padding-right: 0; margin-bottom: 20px; }
+        .custom-list li { position: relative; padding-right: 25px; margin-bottom: 12px; color: #cbd5e1; line-height: 1.7; }
+        body.light-mode .custom-list li { color: #1e293b !important; font-weight: 500; }
+        .custom-list li::before { content: "🔹"; position: absolute; right: 0; top: 2px; }
+
+        body.light-mode .intro-card { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box { background-color: #ffffff !important; color: #0f172a !important; border-color: #cbd5e1; }
+        body.light-mode .feature-box h3, body.light-mode .feature-box p { color: #0f172a !important; }
+        body.light-mode .centered-title { color: #2563eb !important; }
+    </style>
+</head>
+<body>
+
+    <!-- أدوات التحكم العلوية -->
+    <div class="top-controls">
+        <a href="index.html" class="lang-switch-btn" style="text-decoration: none;" onclick="localStorage.setItem('cyberBackupEnabled', 'true');" data-i18n="backHome">🏠 العودة للرئيسية</a>
+        <button class="lang-switch-btn" onclick="toggleChapterLanguage()">🌐 EN / AR</button>
+    </div>
+
+    <!-- رأس الصفحة -->
+    <header class="header slide-in-right">
+        <h1 class="main-title" data-i18n="mainTitle">نظام التوعية والتدريب في الأمن السيبراني</h1>
+        <p class="subtitle" data-i18n="ch9SubTitle">الفصل التاسع: الذكاء الاصطناعي والأمن السيبراني - حماية البيانات ومواجهة الاحتيال والدفاع الذكي</p>
+    </header>
+
+    <main class="main-content slide-in-right">
+
+        <!-- مقدمة عامة -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch9IntroTitle">الذكاء الاصطناعي والأمن السيبراني</h2>
+            <p class="content-paragraph" data-i18n="ch9IntroText">
+                أصبحت أدوات الذكاء الاصطناعي، مثل المساعدات الذكية ومولّدات النصوص والصور والأصوات، جزءاً من حياتنا اليومية في الدراسة والعمل. وهي مفيدة جداً، لكنها تفتح بابين في الأمن السيبراني: الأول هو حماية بياناتنا عند استخدامها، والثاني هو مواجهة من يستغلها في الاحتيال والهجمات. والوعي بالجانبين هو أساس الاستخدام الآمن.
+            </p>
+        </section>
+
+        <!-- 1. أولاً: حماية بياناتك عند استخدام أدوات الذكاء الاصطناعي -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch9Title1">أولاً: حماية بياناتك عند استخدام أدوات الذكاء الاصطناعي</h2>
+
+            <h3 class="sub-heading" data-i18n="ch9SubWhatHappens">ماذا يحدث لما تكتبه؟</h3>
+            <p class="content-paragraph" data-i18n="ch9TextWhatHappens">
+                عندما تكتب نصاً أو ترفع ملفاً أو صورة إلى أداة ذكاء اصطناعي، فإنها تُرسل إلى خوادم الشركة المقدِّمة للخدمة لمعالجتها. وقد تُخزَّن هذه المدخلات مدة من الزمن، وقد تُراجَع من فرق مختصة أو تُستخدم في تحسين النماذج بحسب سياسة كل أداة وإعداداتها. لذلك يجب أن نتعامل مع ما نكتبه بحذر.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch9SubDontEnter">ما الذي لا يجب أن تدخله في هذه الأدوات؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch9_de1">كلمات المرور ورموز التحقق ومفاتيح الدخول والمفاتيح البرمجية (API Keys).</li>
+                <li data-i18n="ch9_de2">أرقام البطاقات المصرفية والحسابات البنكية.</li>
+                <li data-i18n="ch9_de3">الوثائق الرسمية والهويات وجوازات السفر وصورها.</li>
+                <li data-i18n="ch9_de4">المعلومات الطبية أو القانونية الشخصية الحساسة.</li>
+                <li data-i18n="ch9_de5">بيانات العملاء أو الزملاء أو الطلاب أو أي شخص آخر دون إذنه.</li>
+                <li data-i18n="ch9_de6">المستندات السرية الخاصة بعملك أو جامعتك أو شركتك، والأكواد البرمجية الخاصة غير المسموح بمشاركتها.</li>
+                <li data-i18n="ch9_de7">الأسرار والمعلومات التي لا تريد لأي طرف ثالث أن يطّلع عليها.</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 12px; border-right: 4px solid #38bdf8; border-radius: 6px;" data-i18n="ch9GoldenRule">
+                <strong>القاعدة الذهبية:</strong> لا تكتب في أداة ذكاء اصطناعي ما لا تقبل أن تراه خارج سيطرتك. وإذا احتجت إلى المساعدة في نص يحتوي معلومات حساسة، فاحذف الأسماء والأرقام أو استبدلها برموز عامة قبل الإدخال (مثل: "العميل أ" و"المبلغ س").
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch9SubSaferUse">كيف تستخدم الأدوات باستخدام أكثر أماناً؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch9_su1">اقرأ سياسة الخصوصية وشروط الاستخدام: كيف تُخزَّن بياناتك؟ ولمَ تُستخدم؟ وكم مدة الاحتفاظ بها؟</li>
+                <li data-i18n="ch9_su2">راجع إعدادات الخصوصية: كثير من الأدوات تتيح إيقاف حفظ المحادثات أو استخدامها في التدريب، أو حذف السجل.</li>
+                <li data-i18n="ch9_su3">استخدم الحسابات الرسمية والمعتمدة في العمل والمؤسسات بدلاً من الحسابات الشخصية، فهي غالباً أكثر حماية وأوضح في الشروط.</li>
+                <li data-i18n="ch9_su4">حمّل التطبيقات والإضافات من المتاجر الرسمية فقط، فهناك تطبيقات مزيفة تنتحل أسماء أدوات مشهورة لسرقة البيانات.</li>
+                <li data-i18n="ch9_su5">احمِ حسابك بكلمة مرور قوية فريدة وتحقق بخطوتين، فاختراق حسابك قد يكشف كل محادثاتك السابقة.</li>
+                <li data-i18n="ch9_su6">احذف المحادثات الحساسة عند انتهاء الحاجة إليها.</li>
+                <li data-i18n="ch9_su7">احذر من الإضافات والملحقات (Plugins) التي تطلب صلاحيات واسعة على حساباتك وملفاتك، ولا تمنحها إلا عند الضرورة.</li>
+                <li data-i18n="ch9_su8">التزم بسياسة مؤسستك أو جامعتك بشأن استخدام هذه الأدوات.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c9img1.jpg" alt="حماية بياناتك عند استخدام أدوات الذكاء الاصطناعي">
+            </div>
+        </section>
+
+        <!-- 2. ثانياً: لا تثق بكل ما تقوله هذه الأدوات -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch9Title2">ثانياً: لا تثق بكل ما تقوله هذه الأدوات</h2>
+            <p class="content-paragraph" data-i18n="ch9Text2">
+                أدوات الذكاء الاصطناعي قد تخطئ، وقد تقدّم معلومات خاطئة بثقة وأسلوب مقنع (ما يُسمّى "الهلوسة"). وقد يكون الخطأ في موضوع أمني خطيراً.
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch9_nt1">تحقق من المعلومات المهمة من مصادر موثوقة، خصوصاً في المسائل الطبية والقانونية والمالية والأمنية.</li>
+                <li data-i18n="ch9_nt2">لا تنفّذ أوامر أو أكواداً أو إعدادات اقترحتها الأداة دون أن تفهمها وتراجعها، فقد تحتوي أخطاءً أو ثغرات.</li>
+                <li data-i18n="ch9_nt3">لا تعتمد عليها وحدها في قرارات مصيرية.</li>
+                <li data-i18n="ch9_nt4">لا تفترض أن النص المكتوب بالذكاء الاصطناعي خالٍ من الانحياز أو الأخطاء.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c9img2.jpg" alt="لا تثق بكل ما تقوله هذه الأدوات">
+            </div>
+        </section>
+
+        <!-- 3. ثالثاً: كيف يستغل المحتالون الذكاء الاصطناعي؟ -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch9Title3">ثالثاً: كيف يستغل المحتالون الذكاء الاصطناعي؟</h2>
+            <p class="content-paragraph" data-i18n="ch9Text3">
+                الذكاء الاصطناعي يسهّل على المحتالين الإقناع وإخفاء الأخطاء التي كانت تفضحهم سابقاً. وأبرز أساليبهم:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch9_sc1">رسائل التصيّد المتقنة: رسائل بريد أو نصوص خالية من الأخطاء اللغوية، مكتوبة بأسلوب مقنع وبأي لغة، وموجَّهة بدقة لشخص بعينه.</li>
+                <li data-i18n="ch9_sc2">تزييف الأصوات (Voice Cloning): تقليد صوت شخص تعرفه، مثل قريب أو مدير، للاتصال وطلب مال أو معلومات بشكل عاجل.</li>
+                <li data-i18n="ch9_sc3">التزييف العميق (Deepfake): مقاطع فيديو وصور مصنَّعة أو معدَّلة تُظهر شخصاً يقول أو يفعل ما لم يحدث، تُستخدم في الابتزاز والتضليل والاحتيال.</li>
+                <li data-i18n="ch9_sc4">الحسابات والصفحات الوهمية: ملفات شخصية ومواقع تبدو حقيقية، ومحادثات آلية تتفاعل مع الضحايا لكسب الثقة.</li>
+                <li data-i18n="ch9_sc5">الإعلانات والمواقع المزيفة التي تنتحل أدوات الذكاء الاصطناعي نفسها لتنشر برمجيات خبيثة أو تسرق الحسابات.</li>
+                <li data-i18n="ch9_sc6">المعلومات المضلِّلة المنتجة بكميات ضخمة وبسرعة.</li>
+            </ul>
+
+            <h3 class="sub-heading" data-i18n="ch9SubProtect">كيف تحمي نفسك؟</h3>
+            <ul class="custom-list">
+                <li data-i18n="ch9_pr1">أوقف الاستعجال: أي طلب مال أو معلومات "بشكل عاجل جداً" يستحق الشك.</li>
+                <li data-i18n="ch9_pr2">تحقق بوسيلة مختلفة: إذا اتصل بك شخص يطلب مالاً أو بياناتاً، أغلق الخط واتصل به على رقمه المعروف، أو اسأل سؤالاً لا يعرف إجابته إلا الشخص الحقيقي.</li>
+                <li data-i18n="ch9_pr3">اتفق مع أسرتك أو فريقك على كلمة سرّ أو سؤال تحقق للحالات الطارئة.</li>
+                <li data-i18n="ch9_pr4">لا تعتمد على الصوت أو الصورة وحدهما كدليل على هوية أحد.</li>
+                <li data-i18n="ch9_pr5">انتبه لعلامات التزييف: حركة شفاه غير متطابقة، وإضاءة غريبة، وملامح جامدة، وتفاصيل غير منطقية في الخلفية أو اليدين، ونبرة صوت آلية. ولكن لا تعتمد عليها وحدها، فالتزييف يتحسن باستمرار.</li>
+                <li data-i18n="ch9_pr6">ابحث عن المصدر الأصلي للخبر أو المقطع قبل تصديقه أو مشاركته.</li>
+                <li data-i18n="ch9_pr7">قلّل ما تنشره من صور وتسجيلات صوتية عامة عنك، فهي مادة قد تُستغل في التزييف.</li>
+                <li data-i18n="ch9_pr8">فعّل التحقق بخطوتين في كل حساباتك المهمة، فالرسائل المقنعة لا تنفع المحتال إذا لم يستطع تجاوز الخطوة الثانية.</li>
+            </ul>
+            <div class="media-box">
+                <img src="c9img3.jpg" alt="كيف يستغل المحتالون الذكاء الاصطناعي">
+            </div>
+        </section>
+
+        <!-- 4. رابعاً: الذكاء الاصطناعي حليف في الدفاع (مع خامساً والخلاصة) -->
+        <section class="intro-card">
+            <h2 class="centered-title" data-i18n="ch9Title4">رابعاً: الذكاء الاصطناعي حليف في الدفاع</h2>
+            <p class="content-paragraph" data-i18n="ch9Text4">
+                الذكاء الاصطناعي ليس خطراً فقط، بل يخدم الأمن السيبراني أيضاً، ومن استخداماته الدفاعية:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch9_df1">اكتشاف السلوك الشاذ والتهديدات في الشبكات بسرعة أكبر من المراقبة البشرية.</li>
+                <li data-i18n="ch9_df2">تصفية رسائل البريد الاحتيالية والمزعجة.</li>
+                <li data-i18n="ch9_df3">تحليل ملفات وبرامج مشبوهة للكشف عن الخبيثة منها.</li>
+                <li data-i18n="ch9_df4">المساعدة في الاستجابة السريعة للحوادث وترتيب أولويات التنبيهات.</li>
+                <li data-i18n="ch9_df5">كشف الاحتيال في العمليات المالية.</li>
+            </ul>
+            <p class="content-paragraph" data-i18n="ch9Text4Note">
+                لكن هذه الأنظمة ليست معصومة: قد تُنتج إنذارات كاذبة، وقد يحاول المهاجمون خداعها. لذلك تبقى الرقابة البشرية ضرورية.
+            </p>
+
+            <h3 class="sub-heading" data-i18n="ch9SubBuilders">خامساً: لمن يبني ويطوّر أنظمة الذكاء الاصطناعي</h3>
+            <p class="content-paragraph" data-i18n="ch9TextBuilders">
+                المؤسسات والمطوّرون الذين يدمجون الذكاء الاصطناعي في منتجاتهم لهم اعتبارات إضافية:
+            </p>
+            <ul class="custom-list">
+                <li data-i18n="ch9_bd1">حماية بيانات التدريب والمعلومات الشخصية فيها، وتقليل ما يُجمَع منها.</li>
+                <li data-i18n="ch9_bd2">التحكم الصارم في من يصل إلى النماذج والبيانات.</li>
+                <li data-i18n="ch9_bd3">اختبار النظام ضد محاولات التلاعب بمدخلاته (مثل أن تُخفي جهة خبيثة أوامر داخل نصوص أو مستندات تدفع النظام إلى سلوك غير مقصود).</li>
+                <li data-i18n="ch9_bd4">عدم إعطاء النظام صلاحيات أوسع مما يلزم، خصوصاً في الأنظمة التي تنفّذ إجراءات بنفسها.</li>
+                <li data-i18n="ch9_bd5">مراجعة مخرجات النظام قبل الاعتماد عليها في قرارات حساسة، وتسجيل الأحداث ومراقبتها.</li>
+                <li data-i18n="ch9_bd6">الالتزام بقوانين الخصوصية وحماية البيانات، والشفافية مع المستخدمين حول ما يُجمع وكيف يُستخدم.</li>
+                <li data-i18n="ch9_bd7">وضع سياسة واضحة داخل المؤسسة للاستخدام المقبول لهذه الأدوات.</li>
+            </ul>
+
+            <p class="content-paragraph" style="background: rgba(56, 189, 248, 0.1); padding: 15px; border-right: 4px solid #38bdf8; border-radius: 6px; margin-top: 20px;" data-i18n="ch9Summary">
+                <strong>خلاصة:</strong> الذكاء الاصطناعي أداة قوية تخدم من يحسن استخدامها. ولكي نستفيد منه بأمان: نحمي بياناتنا فلا نكتب فيه ما هو سري، ونتحقق مما يقدّمه فلا نصدّقه تصديقاً أعمى، ونكون يقظين أمام الاحتيال الذي يستخدمه، ونستعين به في الدفاع كذلك. فالتقنية تتطور، لكن الوعي البشري يبقى خط الدفاع الأول.
+            </p>
+            <div class="media-box">
+                <img src="c9img4.jpg" alt="الذكاء الاصطناعي حليف في الدفاع">
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0; display: flex; justify-content: space-between; gap: 15px;">
+            <a href="chapter8.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto; background: #334155; color: #f8fafc;" data-i18n="prevChapterBtn">⬅️ العودة للفصل الثامن</a>
+            <a href="chapter10.html" class="primary-btn" style="display: inline-block; padding: 12px 25px; text-decoration: none; width: auto;" data-i18n="nextChapterBtn">الانتقال للفصل العاشر: الاستجابة للحوادث ➡️</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footerText">جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني</p>
+    </footer>
+
+    <script>
+        let currentLang = localStorage.getItem('cyberLang') || 'ar';
+
+        const ch9Translations = {
+            ar: {
+                backHome: "🏠 العودة للرئيسية",
+                mainTitle: "نظام التوعية والتدريب في الأمن السيبراني",
+                ch9SubTitle: "الفصل التاسع: الذكاء الاصطناعي والأمن السيبراني - حماية البيانات ومواجهة الاحتيال والدفاع الذكي",
+                ch9IntroTitle: "الذكاء الاصطناعي والأمن السيبراني",
+                ch9IntroText: "أصبحت أدوات الذكاء الاصطناعي، مثل المساعدات الذكية ومولّدات النصوص والصور والأصوات، جزءاً من حياتنا اليومية في الدراسة والعمل. وهي مفيدة جداً، لكنها تفتح بابين في الأمن السيبراني: الأول هو حماية بياناتنا عند استخدامها، والثاني هو مواجهة من يستغلها في الاحتيال والهجمات. والوعي بالجانبين هو أساس الاستخدام الآمن.",
+                ch9Title1: "أولاً: حماية بياناتك عند استخدام أدوات الذكاء الاصطناعي",
+                ch9SubWhatHappens: "ماذا يحدث لما تكتبه؟",
+                ch9TextWhatHappens: "عندما تكتب نصاً أو ترفع ملفاً أو صورة إلى أداة ذكاء اصطناعي، فإنها تُرسل إلى خوادم الشركة المقدِّمة للخدمة لمعالجتها. وقد تُخزَّن هذه المدخلات مدة من الزمن، وقد تُراجَع من فرق مختصة أو تُستخدم في تحسين النماذج بحسب سياسة كل أداة وإعداداتها. لذلك يجب أن نتعامل مع ما نكتبه بحذر.",
+                ch9SubDontEnter: "ما الذي لا يجب أن تدخله في هذه الأدوات؟",
+                ch9_de1: "كلمات المرور ورموز التحقق ومفاتيح الدخول والمفاتيح البرمجية (API Keys).",
+                ch9_de2: "أرقام البطاقات المصرفية والحسابات البنكية.",
+                ch9_de3: "الوثائق الرسمية والهويات وجوازات السفر وصورها.",
+                ch9_de4: "المعلومات الطبية أو القانونية الشخصية الحساسة.",
+                ch9_de5: "بيانات العملاء أو الزملاء أو الطلاب أو أي شخص آخر دون إذنه.",
+                ch9_de6: "المستندات السرية الخاصة بعملك أو جامعتك أو شركتك، والأكواد البرمجية الخاصة غير المسموح بمشاركتها.",
+                ch9_de7: "الأسرار والمعلومات التي لا تريد لأي طرف ثالث أن يطّلع عليها.",
+                ch9GoldenRule: "القاعدة الذهبية: لا تكتب في أداة ذكاء اصطناعي ما لا تقبل أن تراه خارج سيطرتك. وإذا احتجت إلى المساعدة في نص يحتوي معلومات حساسة، فاحذف الأسماء والأرقام أو استبدلها برموز عامة قبل الإدخال (مثل: \"العميل أ\" و\"المبلغ س\").",
+                ch9SubSaferUse: "كيف تستخدم الأدوات باستخدام أكثر أماناً؟",
+                ch9_su1: "اقرأ سياسة الخصوصية وشروط الاستخدام: كيف تُخزَّن بياناتك؟ ولمَ تُستخدم؟ وكم مدة الاحتفاظ بها؟",
+                ch9_su2: "راجع إعدادات الخصوصية: كثير من الأدوات تتيح إيقاف حفظ المحادثات أو استخدامها في التدريب، أو حذف السجل.",
+                ch9_su3: "استخدم الحسابات الرسمية والمعتمدة في العمل والمؤسسات بدلاً من الحسابات الشخصية، فهي غالباً أكثر حماية وأوضح في الشروط.",
+                ch9_su4: "حمّل التطبيقات والإضافات من المتاجر الرسمية فقط، فهناك تطبيقات مزيفة تنتحل أسماء أدوات مشهورة لسرقة البيانات.",
+                ch9_su5: "احمِ حسابك بكلمة مرور قوية فريدة وتحقق بخطوتين، فاختراق حسابك قد يكشف كل محادثاتك السابقة.",
+                ch9_su6: "احذف المحادثات الحساسة عند انتهاء الحاجة إليها.",
+                ch9_su7: "احذر من الإضافات والملحقات (Plugins) التي تطلب صلاحيات واسعة على حساباتك وملفاتك، ولا تمنحها إلا عند الضرورة.",
+                ch9_su8: "التزم بسياسة مؤسستك أو جامعتك بشأن استخدام هذه الأدوات.",
+                ch9Title2: "ثانياً: لا تثق بكل ما تقوله هذه الأدوات",
+                ch9Text2: "أدوات الذكاء الاصطناعي قد تخطئ، وقد تقدّم معلومات خاطئة بثقة وأسلوب مقنع (ما يُسمّى \"الهلوسة\"). وقد يكون الخطأ في موضوع أمني خطيراً.",
+                ch9_nt1: "تحقق من المعلومات المهمة من مصادر موثوقة، خصوصاً في المسائل الطبية والقانونية والمالية والأمنية.",
+                ch9_nt2: "لا تنفّذ أوامر أو أكواداً أو إعدادات اقترحتها الأداة دون أن تفهمها وتراجعها، فقد تحتوي أخطاءً أو ثغرات.",
+                ch9_nt3: "لا تعتمد عليها وحدها في قرارات مصيرية.",
+                ch9_nt4: "لا تفترض أن النص المكتوب بالذكاء الاصطناعي خالٍ من الانحياز أو الأخطاء.",
+                ch9Title3: "ثالثاً: كيف يستغل المحتالون الذكاء الاصطناعي؟",
+                ch9Text3: "الذكاء الاصطناعي يسهّل على المحتالين الإقناع وإخفاء الأخطاء التي كانت تفضحهم سابقاً. وأبرز أساليبهم:",
+                ch9_sc1: "رسائل التصيّد المتقنة: رسائل بريد أو نصوص خالية من الأخطاء اللغوية، مكتوبة بأسلوب مقنع وبأي لغة، وموجَّهة بدقة لشخص بعينه.",
+                ch9_sc2: "تزييف الأصوات (Voice Cloning): تقليد صوت شخص تعرفه، مثل قريب أو مدير، للاتصال وطلب مال أو معلومات بشكل عاجل.",
+                ch9_sc3: "التزييف العميق (Deepfake): مقاطع فيديو وصور مصنَّعة أو معدَّلة تُظهر شخصاً يقول أو يفعل ما لم يحدث، تُستخدم في الابتزاز والتضليل والاحتيال.",
+                ch9_sc4: "الحسابات والصفحات الوهمية: ملفات شخصية ومواقع تبدو حقيقية، ومحادثات آلية تتفاعل مع الضحايا لكسب الثقة.",
+                ch9_sc5: "الإعلانات والمواقع المزيفة التي تنتحل أدوات الذكاء الاصطناعي نفسها لتنشر برمجيات خبيثة أو تسرق الحسابات.",
+                ch9_sc6: "المعلومات المضلِّلة المنتجة بكميات ضخمة وبسرعة.",
+                ch9SubProtect: "كيف تحمي نفسك؟",
+                ch9_pr1: "أوقف الاستعجال: أي طلب مال أو معلومات \"بشكل عاجل جداً\" يستحق الشك.",
+                ch9_pr2: "تحقق بوسيلة مختلفة: إذا اتصل بك شخص يطلب مالاً أو بياناتاً، أغلق الخط واتصل به على رقمه المعروف، أو اسأل سؤالاً لا يعرف إجابته إلا الشخص الحقيقي.",
+                ch9_pr3: "اتفق مع أسرتك أو فريقك على كلمة سرّ أو سؤال تحقق للحالات الطارئة.",
+                ch9_pr4: "لا تعتمد على الصوت أو الصورة وحدهما كدليل على هوية أحد.",
+                ch9_pr5: "انتبه لعلامات التزييف: حركة شفاه غير متطابقة، وإضاءة غريبة، وملامح جامدة، وتفاصيل غير منطقية في الخلفية أو اليدين، ونبرة صوت آلية. ولكن لا تعتمد عليها وحدها، فالتزييف يتحسن باستمرار.",
+                ch9_pr6: "ابحث عن المصدر الأصلي للخبر أو المقطع قبل تصديقه أو مشاركته.",
+                ch9_pr7: "قلّل ما تنشره من صور وتسجيلات صوتية عامة عنك، فهي مادة قد تُستغل في التزييف.",
+                ch9_pr8: "فعّل التحقق بخطوتين في كل حساباتك المهمة، فالرسائل المقنعة لا تنفع المحتال إذا لم يستطع تجاوز الخطوة الثانية.",
+                ch9Title4: "رابعاً: الذكاء الاصطناعي حليف في الدفاع",
+                ch9Text4: "الذكاء الاصطناعي ليس خطراً فقط، بل يخدم الأمن السيبراني أيضاً، ومن استخداماته الدفاعية:",
+                ch9_df1: "اكتشاف السلوك الشاذ والتهديدات في الشبكات بسرعة أكبر من المراقبة البشرية.",
+                ch9_df2: "تصفية رسائل البريد الاحتيالية والمزعجة.",
+                ch9_df3: "تحليل ملفات وبرامج مشبوهة للكشف عن الخبيثة منها.",
+                ch9_df4: "المساعدة في الاستجابة السريعة للحوادث وترتيب أولويات التنبيهات.",
+                ch9_df5: "كشف الاحتيال في العمليات المالية.",
+                ch9Text4Note: "لكن هذه الأنظمة ليست معصومة: قد تُنتج إنذارات كاذبة، وقد يحاول المهاجمون خداعها. لذلك تبقى الرقابة البشرية ضرورية.",
+                ch9SubBuilders: "خامساً: لمن يبني ويطوّر أنظمة الذكاء الاصطناعي",
+                ch9TextBuilders: "المؤسسات والمطوّرون الذين يدمجون الذكاء الاصطناعي في منتجاتهم لهم اعتبارات إضافية:",
+                ch9_bd1: "حماية بيانات التدريب والمعلومات الشخصية فيها، وتقليل ما يُجمَع منها.",
+                ch9_bd2: "التحكم الصارم في من يصل إلى النماذج والبيانات.",
+                ch9_bd3: "اختبار النظام ضد محاولات التلاعب بمدخلاته (مثل أن تُخفي جهة خبيثة أوامر داخل نصوص أو مستندات تدفع النظام إلى سلوك غير مقصود).",
+                ch9_bd4: "عدم إعطاء النظام صلاحيات أوسع مما يلزم، خصوصاً في الأنظمة التي تنفّذ إجراءات بنفسها.",
+                ch9_bd5: "مراجعة مخرجات النظام قبل الاعتماد عليها في قرارات حساسة، وتسجيل الأحداث ومراقبتها.",
+                ch9_bd6: "الالتزام بقوانين الخصوصية وحماية البيانات، والشفافية مع المستخدمين حول ما يُجمع وكيف يُستخدم.",
+                ch9_bd7: "وضع سياسة واضحة داخل المؤسسة للاستخدام المقبول لهذه الأدوات.",
+                ch9Summary: "خلاصة: الذكاء الاصطناعي أداة قوية تخدم من يحسن استخدامها. ولكي نستفيد منه بأمان: نحمي بياناتنا فلا نكتب فيه ما هو سري، ونتحقق مما يقدّمه فلا نصدّقه تصديقاً أعمى، ونكون يقظين أمام الاحتيال الذي يستخدمه، ونستعين به في الدفاع كذلك. فالتقنية تتطور، لكن الوعي البشري يبقى خط الدفاع الأول.",
+                prevChapterBtn: "⬅️ العودة للفصل الثامن",
+                nextChapterBtn: "الانتقال للفصل العاشر: الاستجابة للحوادث ➡️",
+                footerText: "جميع حقوق الطبع والنشر محفوظة © 2027 | نظام التوعية والتدريب في الأمن السيبراني"
+            },
+            en: {
+                backHome: "🏠 Back to Home",
+                mainTitle: "Cybersecurity Awareness and Training System",
+                ch9SubTitle: "Chapter 9: AI & Cybersecurity - Protecting data, countering fraud, and smart defense",
+                ch9IntroTitle: "Artificial Intelligence and Cybersecurity",
+                ch9IntroText: "AI tools—such as smart assistants and text, image, and voice generators—have become part of our daily lives in study and work. They are very useful, but they open two doors in cybersecurity: first, protecting our data when using them, and second, confronting those who exploit them in fraud and attacks. Awareness of both sides is the foundation of safe use.",
+                ch9Title1: "First: Protecting Your Data When Using AI Tools",
+                ch9SubWhatHappens: "What Happens to What You Write?",
+                ch9TextWhatHappens: "When you write text or upload a file or image to an AI tool, it is sent to the service provider's servers for processing. Inputs may be stored for a period of time, reviewed by specialized teams, or used to improve models depending on each tool's policy and settings. Therefore, we must treat what we write with caution.",
+                ch9SubDontEnter: "What Should You Not Enter into These Tools?",
+                ch9_de1: "Passwords, verification codes, login keys, and API keys.",
+                ch9_de2: "Bank card numbers and bank accounts.",
+                ch9_de3: "Official documents, IDs, passports, and their photos.",
+                ch9_de4: "Sensitive personal medical or legal information.",
+                ch9_de5: "Data of clients, colleagues, students, or anyone else without permission.",
+                ch9_de6: "Confidential documents belonging to your work, university, or company, and proprietary code not permitted to be shared.",
+                ch9_de7: "Secrets and information you do not want any third party to see.",
+                ch9GoldenRule: "Golden Rule: Do not enter into an AI tool anything you would not accept seeing outside your control. If you need help with text containing sensitive info, remove names and numbers or replace them with generic placeholders before entering (e.g., 'Client A' and 'Amount X').",
+                ch9SubSaferUse: "How to Use Tools More Safely?",
+                ch9_su1: "Read the privacy policy and terms of use: How is your data stored? Why is it used? How long is it retained?",
+                ch9_su2: "Review privacy settings: Many tools allow disabling chat saving or training usage, or deleting history.",
+                ch9_su3: "Use official, approved work/institutional accounts instead of personal accounts, as they are often better protected with clearer terms.",
+                ch9_su4: "Download apps and extensions only from official stores, as fake apps impersonate popular tools to steal data.",
+                ch9_su5: "Protect your account with a strong, unique password and 2FA, as a breach could expose all past chats.",
+                ch9_su6: "Delete sensitive conversations once no longer needed.",
+                ch9_su7: "Be cautious with plugins/extensions requesting broad permissions on accounts and files, granting them only when necessary.",
+                ch9_su8: "Follow your institution's or university's policy on using these tools.",
+                ch9Title2: "Second: Do Not Trust Everything These Tools Say",
+                ch9Text2: "AI tools can make mistakes and present false information with confidence and a persuasive style (known as 'hallucination'). An error on a security topic can be dangerous.",
+                ch9_nt1: "Verify important information from reliable sources, especially in medical, legal, financial, and security matters.",
+                ch9_nt2: "Do not execute commands, code, or configurations suggested by the tool without understanding and reviewing them, as they may contain bugs or vulnerabilities.",
+                ch9_nt3: "Do not rely on them alone for critical decisions.",
+                ch9_nt4: "Do not assume AI-generated text is free of bias or errors.",
+                ch9Title3: "Third: How Scammers Exploit Artificial Intelligence",
+                ch9Text3: "AI makes it easier for scammers to persuade and hide errors that previously gave them away. Key methods include:",
+                ch9_sc1: "Sophisticated phishing messages: Emails or texts free of typos, written persuasively in any language, and targeted precisely at an individual.",
+                ch9_sc2: "Voice Cloning: Imitating the voice of someone you know, such as a relative or manager, to call and urgently ask for money or info.",
+                ch9_sc3: "Deepfake: Synthetic or manipulated videos and images showing someone saying or doing what never happened, used in extortion, misinformation, and fraud.",
+                ch9_sc4: "Fake accounts and pages: Profiles and sites looking real, and automated chats interacting with victims to build trust.",
+                ch9_sc5: "Fake ads and websites impersonating AI tools themselves to spread malware or steal accounts.",
+                ch9_sc6: "Misinformation generated in massive quantities and at high speed.",
+                ch9SubProtect: "How Do You Protect Yourself?",
+                ch9_pr1: "Stop urgency: Any request for money or information 'very urgently' deserves suspicion.",
+                ch9_pr2: "Verify through a different channel: If someone calls asking for money or data, hang up and call their known number, or ask a question only the real person knows.",
+                ch9_pr3: "Agree with your family or team on a passphrase or verification question for emergencies.",
+                ch9_pr4: "Do not rely on voice or image alone as proof of someone's identity.",
+                ch9_pr5: "Watch for deepfake signs: mismatched lip movement, weird lighting, stiff expressions, illogical details in background or hands, and robotic tone—though don't rely on them alone as deepfakes improve constantly.",
+                ch9_pr6: "Find the original source of news or clips before believing or sharing.",
+                ch9_pr7: "Limit public photos and voice recordings of yourself, as they can be exploited for synthesis.",
+                ch9_pr8: "Enable 2FA on all important accounts; persuasive messages won't help a scammer who cannot pass the second step.",
+                ch9Title4: "Fourth: AI as an Ally in Defense",
+                ch9Text4: "AI is not only a risk; it also serves cybersecurity. Defensive uses include:",
+                ch9_df1: "Detecting anomalous behavior and network threats faster than human monitoring.",
+                ch9_df2: "Filtering fraudulent and spam emails.",
+                ch9_df3: "Analyzing suspicious files and programs to detect malicious ones.",
+                ch9_df4: "Assisting in rapid incident response and prioritizing alerts.",
+                ch9_df5: "Detecting fraud in financial transactions.",
+                ch9Text4Note: "However, these systems are not infallible: they can produce false alarms, and attackers may try to fool them. Thus human oversight remains essential.",
+                ch9SubBuilders: "Fifth: For Those Building and Developing AI Systems",
+                ch9TextBuilders: "Organizations and developers integrating AI into products have additional considerations:",
+                ch9_bd1: "Protecting training data and personal information within it, and minimizing what is collected.",
+                ch9_bd2: "Strict access control over who reaches models and data.",
+                ch9_bd3: "Testing the system against input manipulation attempts (such as malicious actors hiding instructions inside text or documents to trigger unintended behavior).",
+                ch9_bd4: "Not granting broader permissions than needed, especially in agentic systems that execute actions autonomously.",
+                ch9_bd5: "Reviewing system outputs before relying on them in sensitive decisions, and logging and monitoring events.",
+                ch9_bd6: "Complying with privacy and data protection laws, and being transparent with users about what is collected and how it is used.",
+                ch9_bd7: "Establishing a clear internal policy for acceptable use of these tools.",
+                ch9Summary: "Summary: AI is a powerful tool that serves those who use it well. To benefit safely: protect our data by not entering secrets, verify what it provides rather than trusting blindly, stay alert to fraud using it, and leverage it in defense too. Technology evolves, but human awareness remains the first line of defense.",
+                prevChapterBtn: "⬅️ Back to Chapter 8",
+                nextChapterBtn: "Proceed to Chapter 10: Incident Response ➡️",
+                footerText: "All Rights Reserved © 2027 | Cybersecurity Awareness and Training System"
+            }
+        };
+
+        function toggleChapterLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            localStorage.setItem('cyberLang', currentLang);
+            const htmlRoot = document.getElementById('htmlRoot');
+            htmlRoot.setAttribute('lang', currentLang);
+            htmlRoot.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (ch9Translations[currentLang][key]) {
+                    el.innerText = ch9Translations[currentLang][key];
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (currentLang === 'en') {
+                toggleChapterLanguage();
+                currentLang = 'en';
+            }
+            if (localStorage.getItem('cyberThemeMode') === 'light') {
+                document.body.classList.add('light-mode');
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
